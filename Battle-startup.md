@@ -20,3 +20,32 @@ Init battle function (`C2/23ED`):
   * If front attack, set top byte of ATB = [0 .. Speed(`$3B19`,Y)-1] + Speed + specific_incrementor + (10 - number of valid entities) * 16. Top byte of ATB is set to 255 if overflowed.
   * If back or pincer, set top byte ATB of characters to specific_incrementor + 1
   * If preemptive or side attack, set top byte ATB of monsters to 2
+
+
+***
+
+### Specific incrementor for ATB stratup, to be deciphered
+
+```
+Randomly picks a bit set in A
+
+C2/522A: 5A           PHY
+C2/522B: 08           PHP 
+C2/522C: C2 20        REP #$20       (Set 16-bit Accumulator)
+C2/522E: 85 EE        STA $EE
+C2/5230: 20 0E 52     JSR $520E      (X = number of bits set in A)
+C2/5233: 8A           TXA 
+C2/5234: F0 0E        BEQ $5244      (Exit if no bits set)
+C2/5236: 20 65 4B     JSR $4B65      (random: 0 to A - 1)
+C2/5239: AA           TAX 
+C2/523A: 38           SEC 
+C2/523B: 7B           TDC 
+C2/523C: 2A           ROL 
+C2/523D: 24 EE        BIT $EE
+C2/523F: F0 FB        BEQ $523C
+C2/5241: CA           DEX 
+C2/5242: 10 F8        BPL $523C
+C2/5244: 28           PLP 
+C2/5245: 7A           PLY 
+C2/5246: 60           RTS 
+```
