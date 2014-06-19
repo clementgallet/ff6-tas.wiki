@@ -59,6 +59,18 @@ $0003                               Palette index
 $0004                               Size template
 ```
 
+### Relevant addresses in normal conditions
+
+$81A8: tile pointer
+$81AA: index to map used
+$81AB: Stencil bit
+$81AC: first bit is 8-bit or 16-bit bitmap, rest is ??? (comes from $D27002+5*enemy_id)
+$8256: width/8
+$8257: height/8
+$2000: group formation mould index?
+$64: $81A8 * 8 (temp?)
+$66: $81A9 * 32 (temp?)
+
 ### Function C1/205A
 
 ### Function C1/215F
