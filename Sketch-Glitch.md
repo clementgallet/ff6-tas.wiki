@@ -107,3 +107,25 @@ else // 16-High Monster
     $(822D+Y) = $(D20000+X)
 }
 ```
+
+
+To investigate: function `C1/2233` copy a bunch of bytes:
+```
+C1/2246:	AD5482  	LDA $8254
+C1/2249:	A8      	TAY 
+C1/224A:	18      	CLC 
+C1/224B:	691800  	ADC #$0018
+C1/224E:	8D5482  	STA $8254
+C1/2251:	A90800  	LDA #$0008
+C1/2254:	8512    	STA $12
+C1/2256:	B764    	LDA [$64],Y
+C1/2258:	9210    	STA ($10)
+C1/225A:	E610    	INC $10
+C1/225C:	E610    	INC $10
+C1/225E:	C8      	INY 
+C1/225F:	C8      	INY 
+C1/2260:	C612    	DEC $12
+C1/2262:	D0F2    	BNE $2256
+```
+It copies 0x08*2 bytes from [$64]+$8254 (possibly corrupted) to the address in $10.
+Also, the caller, function `C1/22A5`, can loop a lot, so a whole lot of copies!!
