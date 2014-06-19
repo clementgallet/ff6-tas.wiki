@@ -47,6 +47,8 @@ Tree of called functions and variables that are possibly corrupted:
 	* loop the loop $8253 times, each time adding 0x0200 to $61
 
 
+***
+
 Range `D27000-D2777F` contains monster visual specifications (384 elements, 5 bytes each). The structure of this table is:
 
 ```
@@ -57,6 +59,7 @@ $0003                               Palette index
 $0004                               Size template
 ```
 
+### Function C1/205A
 
 ### Function C1/215F
 
