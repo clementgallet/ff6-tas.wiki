@@ -119,3 +119,18 @@ $824D = $824E = 0;
 ```
 
 ### Function C1/22A5
+
+Test with Geiger's debugger, non glitch case:
+```
+$C1/2256 B7 64       LDA [$64],y[$E9:CF10]   A:0008 X:0000 Y:0000 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:AE3F]   A:0102 X:0000 Y:0000 P:envmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$E9:CF40]   A:0008 X:0002 Y:0030 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:B03F]   A:AC7F X:0002 Y:0030 P:eNvmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$E9:CFE8]   A:0008 X:0004 Y:00D8 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:B25F]   A:72AE X:0004 Y:00D8 P:envmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$E9:D108]   A:0008 X:0008 Y:01F8 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:B69F]   A:1E28 X:0008 Y:01F8 P:envmxdIzc
+```
