@@ -68,6 +68,7 @@ $81AC: first bit is 8-bit or 16-bit bitmap, rest is ??? (comes from $D27002+5*en
 $8256: width/8
 $8257: height/8
 $2000: group formation mould index?
+$61: how a specific enemy in a specific mould is shifted when displayed (see `C1/205A`)
 $64: $81A8 * 8 (temp?)
 $66: $81A9 * 32 (temp?)
 
@@ -116,3 +117,5 @@ $8253 = min(X, $8257); // Yes, the X from before. It probably contains the size 
 $8251 = $8252 = min($12, $8256);
 $824D = $824E = 0;
 ```
+
+### Function C1/22A5
