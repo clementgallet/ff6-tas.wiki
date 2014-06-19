@@ -134,3 +134,19 @@ $C1/2258 92 10       STA ($10)  [$7E:B25F]   A:72AE X:0004 Y:00D8 P:envmxdIzc
 $C1/2256 B7 64       LDA [$64],y[$E9:D108]   A:0008 X:0008 Y:01F8 P:envmxdIzc
 $C1/2258 92 10       STA ($10)  [$7E:B69F]   A:1E28 X:0008 Y:01F8 P:envmxdIzc
 ```
+
+During glitch:
+* $8250 = 0x00, so the following BCC is always executed:
+```
+C1/222F:	2E5082  	ROL $8250
+C1/22AA:	9005    	BCC $22B1
+```
+* $8251 = 0x10
+* $8252 = 0x04
+* $8253 = 0xFF
+* $8254 = 0x10
+* $8255 = 0x10
+* $8256 = 0x06
+* $61 = 0xB03F
+* $64 = 0x74D0
+* $66 = 0x00EA
