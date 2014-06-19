@@ -21,20 +21,31 @@ C2:F5F1 22 D1 24 C1     JSL $C124D1
 C2:F5F5 4C 09 F8        JMP $F809
 ```
 
-When the sketch misses, instruction `LDA ($76),Y` (loaded from `7E:2D71` according to masterZed) contains 0xff instead of some low values. So `LDA $2001,X` is fetching the 16-bit integer `$7E:20FF - $7E:2100`). `$7E:20FF` contains information about the usability of the 28th spell (was used/available). `$7E:2100` contains the aiming byte of the 28th spell.
+When the sketch misses, instruction `LDA ($76),Y` (loaded from `7E:2D71` according to masterZed) contains 0xff instead of some low values (probably the enemy number, from 0 to 5). So `LDA $2001,X` is fetching the 16-bit integer `$7E:20FF - $7E:2100` which was supposed to contain the corresponding enemy sprite id. `$7E:20FF` contains information about the usability of the 28th spell (was used/available). `$7E:2100` contains the aiming byte of the 28th spell. In an example of working sketch glitch conditions, the 16-bit integer `$7E:20FF - $7E:2100` is 0x417f.
 
-When sketch glitch conditions are present, the 16-bit integer `$7E:20FF - $7E:2100` is 0x417f, and the following code in function `C1/24F5` is executed with X = 0x477b starting `C1/24FF`. X is used as an index for many fetches in this function.
+The  function `C1/24D1` and sub-functions are executed with X = 0x417f. X is used as an offset for many memory fetches, which will generate many mistakes.
 
 ### Then what?
 
-This function loads these addresses:
-```
-C1/24FF:	BF0270D2	LDA $D27002,X
-C1/250E:	BF0070D2	LDA $D27000,X
-C1/251B:	BF0170D2	LDA $D27001,X
-C1/2524:	BF0270D2	LDA $D27002,X
-C1/2539:	BF0470D2	LDA $D27004,X
-```
+Tree of called functions and variables that are possibly corrupted:
+* `C1/24D1`
+  * `C1/2020`
+    * erase $AE3F -> $CE3F I think...?
+  * `C1/24F5`
+    * corrupt $6169 (16-bits), $81A8 (16-bits), $81AA, $81AB, $81AC, $64, $66
+    * `C1/210B`
+  * `C1/24E5`
+    * `C1/215F`
+      * erase $822D -> $824D ?
+      * rewrite $822D -> $824D from $D20000,X (possible garbage data)
+  * `C1/22A5`
+    * `C1/2209`
+	  * corrupt $8250, $824F
+    * `C1/2233`
+      * copy bytes from address in $64 + $8254 (not corrupted?) to address in $61 (corrupted?)
+	* loop those two functions $8252 times
+	* loop the loop $8253 times, each time adding 0x0200 to $61
+
 
 Range `D27000-D2777F` contains monster visual specifications (384 elements, 5 bytes each). The structure of this table is:
 
@@ -46,7 +57,8 @@ $0003                               Palette index
 $0004                               Size template
 ```
 
-`$D27004,X` is set to `$81AA` which is then used in function `C1/215F`:
+
+### Function C1/215F
 
 ```
 C1/216A:	ADAC81  	LDA $81AC
@@ -107,25 +119,3 @@ else // 16-High Monster
     $(822D+Y) = $(D20000+X)
 }
 ```
-
-
-To investigate: function `C1/2233` copy a bunch of bytes:
-```
-C1/2246:	AD5482  	LDA $8254
-C1/2249:	A8      	TAY 
-C1/224A:	18      	CLC 
-C1/224B:	691800  	ADC #$0018
-C1/224E:	8D5482  	STA $8254
-C1/2251:	A90800  	LDA #$0008
-C1/2254:	8512    	STA $12
-C1/2256:	B764    	LDA [$64],Y
-C1/2258:	9210    	STA ($10)
-C1/225A:	E610    	INC $10
-C1/225C:	E610    	INC $10
-C1/225E:	C8      	INY 
-C1/225F:	C8      	INY 
-C1/2260:	C612    	DEC $12
-C1/2262:	D0F2    	BNE $2256
-```
-It copies 0x08*2 bytes from [$64]+$8254 (possibly corrupted) to the address in $10.
-Also, the caller, function `C1/22A5`, can loop a lot, so a whole lot of copies!!
