@@ -25,6 +25,8 @@ When the sketch misses, instruction `LDA ($76),Y` (loaded from `7E:2D71` accordi
 
 The  function `C1/24D1` and sub-functions are executed with X = 0x417f. X is used as an offset for many memory fetches, which will generate many mistakes.
 
+***
+
 ### Then what?
 
 Tree of called functions and variables that are possibly corrupted:
@@ -59,20 +61,34 @@ $0003                               Palette index
 $0004                               Size template
 ```
 
+***
+
 ### Relevant addresses in normal conditions
 
-$81A8: tile pointer
-$81AA: index to map used
-$81AB: Stencil bit
-$81AC: first bit is 8-bit or 16-bit bitmap, rest is ??? (comes from $D27002+5*enemy_id)
-$8256: width/8
-$8257: height/8
-$2000: group formation mould index?
-$61: how a specific enemy in a specific mould is shifted when displayed (see `C1/205A`)
-$64: $81A8 * 8 (temp?)
-$66: $81A9 * 32 (temp?)
+* $81A8: tile pointer
+* $81AA: index to map used
+* $81AB: Stencil bit
+* $81AC: first bit is 8-bit or 16-bit bitmap, rest is ??? (comes from $D27002+5*enemy_id)
+* $824D: loop decrementor, inited as 0x10
+* $824E: loop incrementor, inited as 0, incremented by 2, used as index X for next two variables:
+* $824F: temp for $822E,X, shifted left every loop iteration
+* $8250: temp for $822D,X, rotated left every loop iteration
+* $8251: constant, set as sprite width
+* $8252: loop decrementor, set as sprite width
+* $8253: loop decrementor, set as sprite height
+* $8254: loop incrementor, set as 0, incremented by 0x18 or 0x20
+* $8256: width/8
+* $8257: height/8
+* $2000: group formation mould index?
+* $61: how a specific enemy in a specific mould is shifted when displayed (see `C1/205A`)
+* $64: $81A8 * 8 (temp?)
+* $66: $81A9 * 32 (temp?)
+
+***
 
 ### Function C1/205A
+
+***
 
 ### Function C1/215F
 
@@ -83,7 +99,7 @@ for (X=0; X<0x20; X++)
 
 if ($81AC & 0x40) == 0 // 8-High Monster
 {
-  X = $81AA * 8 + $D2A820
+  X = $81AA * 8 + $D2A820 (contains 0xA822)
   for (Y = 0; Y < 0x10; Y += 2, X++)
     $(822D+Y) = $(D20000+X)
 }
@@ -117,6 +133,8 @@ $8253 = min(X, $8257); // Yes, the X from before. It probably contains the size 
 $8251 = $8252 = min($12, $8256);
 $824D = $824E = 0;
 ```
+
+***
 
 ### Function C1/22A5
 
