@@ -183,3 +183,83 @@ C1/22AA:	9005    	BCC $22B1
 * $61 = 0xB03F
 * $64 = 0x74D0
 * $66 = 0x00EA
+
+```
+$C1/2256 B7 64       LDA [$64],y[$EA:74D0]   A:0008 X:0020 Y:0000 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:CE9F]   A:DB67 X:0020 Y:0000 P:eNvmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:74E8]   A:0008 X:0020 Y:0018 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:CF7F]   A:00DF X:0020 Y:0018 P:envmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:7668]   A:0008 X:002E Y:0198 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:DE1F]   A:FC03 X:002E Y:0198 P:eNvmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:7AB8]   A:0008 X:00B8 Y:05E8 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:667F]   A:F50A X:00B8 Y:05E8 P:eNvmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:7B30]   A:0008 X:00BE Y:0660 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:6C3F]   A:0100 X:00BE Y:0660 P:envmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:7C20]   A:0008 X:00C4 Y:0750 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:725F]   A:F800 X:00C4 Y:0750 P:eNvmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:7D88]   A:0008 X:0020 Y:08B8 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:CE9F]   A:000F X:0020 Y:08B8 P:envmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:7E00]   A:0008 X:0026 Y:0930 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:D47F]   A:034B X:0026 Y:0930 P:envmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:7EF0]   A:0008 X:002A Y:0A20 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:D9DF]   A:C1FE X:002A Y:0A20 P:eNvmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:80D0]   A:0008 X:003C Y:0C00 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:EAFF]   A:327E X:003C Y:0C00 P:envmxdIzc
+...
+$C1/2256 B7 64       LDA [$64],y[$EA:82B0]   A:0008 X:0080 Y:0DE0 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:2E7F]   A:BCDD X:0080 Y:0DE0 P:eNvmxdIzc
+...
+$C1/2233 5A          PHY                     A:000B X:00BA Y:00A0 P:envMxdIZC
+$C1/2234 C2 20       REP #$20                A:000B X:00BA Y:00A0 P:envMxdIZC
+$C1/2236 98          TYA                     A:000B X:00BA Y:00A0 P:envmxdIZC
+$C1/2237 18          CLC                     A:00A0 X:00BA Y:00A0 P:envmxdIzC
+$C1/2238 65 61       ADC $61    [$00:0061]   A:00A0 X:00BA Y:00A0 P:envmxdIzc
+$C1/223A 85 10       STA $10    [$00:0010]   A:68DF X:00BA Y:00A0 P:envmxdIzc
+$C1/223C 7B          TDC                     A:68DF X:00BA Y:00A0 P:envmxdIzc
+$C1/223D E2 20       SEP #$20                A:0000 X:00BA Y:00A0 P:envmxdIZc
+$C1/223F AD AC 81    LDA $81AC  [$7E:81AC]   A:0000 X:00BA Y:00A0 P:envMxdIZc
+$C1/2242 10 37       BPL $37    [$227B]      A:00D4 X:00BA Y:00A0 P:eNvMxdIzc
+$C1/2244 C2 20       REP #$20                A:00D4 X:00BA Y:00A0 P:eNvMxdIzc
+$C1/2246 AD 54 82    LDA $8254  [$7E:8254]   A:00D4 X:00BA Y:00A0 P:eNvmxdIzc
+$C1/2249 A8          TAY                     A:0ED0 X:00BA Y:00A0 P:envmxdIzc
+$C1/224A 18          CLC                     A:0ED0 X:00BA Y:0ED0 P:envmxdIzc
+$C1/224B 69 18 00    ADC #$0018              A:0ED0 X:00BA Y:0ED0 P:envmxdIzc
+$C1/224E 8D 54 82    STA $8254  [$7E:8254]   A:0EE8 X:00BA Y:0ED0 P:envmxdIzc
+$C1/2251 A9 08 00    LDA #$0008              A:0EE8 X:00BA Y:0ED0 P:envmxdIzc
+$C1/2254 85 12       STA $12    [$00:0012]   A:0008 X:00BA Y:0ED0 P:envmxdIzc
+$C1/2256 B7 64       LDA [$64],y[$EA:83A0]   A:0008 X:00BA Y:0ED0 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:68DF]   A:0000 X:00BA Y:0ED0 P:envmxdIZc
+...
+$C1/2233 5A          PHY                     A:000B X:00C2 Y:00A0 P:envMxdIZC
+$C1/2234 C2 20       REP #$20                A:000B X:00C2 Y:00A0 P:envMxdIZC
+$C1/2236 98          TYA                     A:000B X:00C2 Y:00A0 P:envmxdIZC
+$C1/2237 18          CLC                     A:00A0 X:00C2 Y:00A0 P:envmxdIzC
+$C1/2238 65 61       ADC $61    [$00:0061]   A:00A0 X:00C2 Y:00A0 P:envmxdIzc
+$C1/223A 85 10       STA $10    [$00:0010]   A:70DF X:00C2 Y:00A0 P:envmxdIzc
+$C1/223C 7B          TDC                     A:70DF X:00C2 Y:00A0 P:envmxdIzc
+$C1/223D E2 20       SEP #$20                A:0000 X:00C2 Y:00A0 P:envmxdIZc
+$C1/223F AD AC 81    LDA $81AC  [$7E:81AC]   A:0000 X:00C2 Y:00A0 P:envMxdIZc
+$C1/2242 10 37       BPL $37    [$227B]      A:00D4 X:00C2 Y:00A0 P:eNvMxdIzc
+$C1/2244 C2 20       REP #$20                A:00D4 X:00C2 Y:00A0 P:eNvMxdIzc
+$C1/2246 AD 54 82    LDA $8254  [$7E:8254]   A:00D4 X:00C2 Y:00A0 P:eNvmxdIzc
+$C1/2249 A8          TAY                     A:0FC0 X:00C2 Y:00A0 P:envmxdIzc
+$C1/224A 18          CLC                     A:0FC0 X:00C2 Y:0FC0 P:envmxdIzc
+$C1/224B 69 18 00    ADC #$0018              A:0FC0 X:00C2 Y:0FC0 P:envmxdIzc
+$C1/224E 8D 54 82    STA $8254  [$7E:8254]   A:0FD8 X:00C2 Y:0FC0 P:envmxdIzc
+$C1/2251 A9 08 00    LDA #$0008              A:0FD8 X:00C2 Y:0FC0 P:envmxdIzc
+$C1/2254 85 12       STA $12    [$00:0012]   A:0008 X:00C2 Y:0FC0 P:envmxdIzc
+$C1/2256 B7 64       LDA [$64],y[$EA:8490]   A:0008 X:00C2 Y:0FC0 P:envmxdIzc
+$C1/2258 92 10       STA ($10)  [$7E:70DF]   A:68DF X:00C2 Y:0FC0 P:envmxdIzc
+...
+$C1/2233 5A          PHY                     A:0001 X:00FE Y:01E0 P:envMxdIZC
+=> X = 0x00FE
+```
