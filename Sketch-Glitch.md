@@ -30,10 +30,15 @@ The  function `C1/24D1` and sub-functions are executed with X = 0x417f. X is use
 ### What's in this battle spell table?
 
 During battle startup, the spell list is compressed and stored for each character. The table starts at `$208E` and each spell (and lores also) takes 4 bytes:
+
 1. Spell id
-2. Spell availability (see function `C2/5763`). At startup, bit 7 is set if Imped and spell not Imp, or insufficient MP.
+2. Spell availability (see function `C2/5763`).
 3. Aiming byte (from $C46AC0 + 14*spell_id)
 4. Spell MP cost (from $C46AC5 + 14*spell_id)
+
+At the battle startup and after each turn, function `C2/083F` is called. For a given entity, if his Imp status is toggled, the attack/spell costs him MP to cast, or the attack itself affects his MP because he's a target [or the caster, if it's a draining attack]), then it updates availability of entries on Esper, Magic and Lore menus (function `C2/5763`).
+
+In function `C2/5763`, carry is set if Imped and spell not Imp, or insufficient MP. Then, spell availability is rotated right, putting the carry in bit 7.
 
 ***
 
