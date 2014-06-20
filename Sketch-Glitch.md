@@ -27,6 +27,16 @@ The  function `C1/24D1` and sub-functions are executed with X = 0x417f. X is use
 
 ***
 
+### What's in this battle spell table?
+
+During battle startup, the spell list is compressed and stored for each character. The table starts at `$208E` and each spell (and lores also) takes 4 bytes:
+1. Spell id
+2. Spell availability (see function `C2/5763`)
+3. Aiming byte (from $C46AC0 + 14*spell_id)
+4. Spell MP cost (from $C46AC5 + 14*spell_id)
+
+***
+
 ### Then what?
 
 Tree of called functions and variables that are possibly corrupted:
