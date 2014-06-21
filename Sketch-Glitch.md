@@ -23,7 +23,9 @@ C2:F5F5 4C 09 F8        JMP $F809
 
 When the sketch misses, instruction `LDA ($76),Y` (loaded from `7E:2D71` according to masterZed) contains 0xff instead of some low values (probably the enemy number, from 0 to 5). So `LDA $2001,X` is fetching the 16-bit integer `$7E:20FF - $7E:2100` which was supposed to contain the corresponding enemy sprite id. `$7E:20FF` contains information about the usability of the 28th spell (was used/available). `$7E:2100` contains the aiming byte of the 28th spell. In an example of working sketch glitch conditions, the 16-bit integer `$7E:20FF - $7E:2100` is 0x417f.
 
-The  function `C1/24D1` and sub-functions are executed with X = 0x417f. X is used as an offset for many memory fetches, which will generate many mistakes.
+The function `C1/24D1` and sub-functions are executed with X = 0x417F. X is used as an offset for many memory fetches, which will generate many mistakes. The main mistake will be to set the height of the enemy sprite to 0. Then, during a double loop to copy the enemy sprite from one place to another, the number of iterations of the loop will be 255, because the height will first be decreased by one (0 - 1 = 255) and the loop will stop when the height is zero.
+
+The size template is taken as the address t = $(D27004 + (X << 2) + X). For X = 0x417F, the address becomes $D2B77F so t = 0xFE. Then, the disposition of tiles in the enemy sprite is extracted starting address D = $(D2AC24 + 32 * t) = $D2DDC0. The height is then computed from the number of consecutive non-empty values in [D,D+0x20]. However, $D2DDC0 = 0 so it sets the height to 0.
 
 ***
 
@@ -99,10 +101,6 @@ $0004                               Size template
 * $61: how a specific enemy in a specific mould is shifted when displayed (see `C1/205A`)
 * $64: $81A8 * 8 (temp?)
 * $66: $81A9 * 32 (temp?)
-
-***
-
-### Function C1/205A
 
 ***
 
@@ -309,7 +307,7 @@ $C1/2233 5A          PHY                     A:0001 X:00FE Y:01E0 P:envMxdIZC
 
 ### Function C1/3E72 - Fill $8259+ based on mold number
 
-```
+```c
 char sprite_infos1[0x6][0x44]; // $8259
 char sprite_infos2[0x6][0x44]; // $83F1
 char sprite_infos3[0x6][0x44]; // $8589
