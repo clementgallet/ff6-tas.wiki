@@ -153,27 +153,67 @@ $824D = $824E = 0;
 
 ### Function C1/22A5
 
-Test with Geiger's debugger, non glitch case:
-```
-$C1/2256 B7 64       LDA [$64],y[$E9:CF10]   A:0008 X:0000 Y:0000 P:envmxdIzc
-$C1/2258 92 10       STA ($10)  [$7E:AE3F]   A:0102 X:0000 Y:0000 P:envmxdIzc
-...
-$C1/2256 B7 64       LDA [$64],y[$E9:CF40]   A:0008 X:0002 Y:0030 P:envmxdIzc
-$C1/2258 92 10       STA ($10)  [$7E:B03F]   A:AC7F X:0002 Y:0030 P:eNvmxdIzc
-...
-$C1/2256 B7 64       LDA [$64],y[$E9:CFE8]   A:0008 X:0004 Y:00D8 P:envmxdIzc
-$C1/2258 92 10       STA ($10)  [$7E:B25F]   A:72AE X:0004 Y:00D8 P:envmxdIzc
-...
-$C1/2256 B7 64       LDA [$64],y[$E9:D108]   A:0008 X:0008 Y:01F8 P:envmxdIzc
-$C1/2258 92 10       STA ($10)  [$7E:B69F]   A:1E28 X:0008 Y:01F8 P:envmxdIzc
+```c
+char i = 0; // $824D
+char j = 0; // $824E
+char k; // $824F
+char l; // $8250
+char m = 0; // $8254
+char n; // $12
+char sprite[20] // $822D
+short address_to; // $10
+short address_from; // $64
+char offset = 0; // Y
+const short base_address; // $61
+const char const_sprite_width; // $8251
+char sprite_width; // $8252
+char sprite_height; // $8253
+
+
+for (; sprite_height != 0; sprite_height--){
+offset = 0;
+for (sprite_width = const_sprite_width; sprite_width != 0; sprite_width--){
+
+if (i == 0){
+  i = 0x10;
+  l = sprite[j];
+  k = sprite[j+1];
+  j = j + 2;
+}
+i--;
+
+// Basically, shift left the 16-bit integer (l << 8) | k.
+k <<= 1;
+rotate_left(l);
+
+if (carry_set){
+  address_to = base_address;
+  if (bit16_mode){ // $81AC
+    for (n = 0; n < 0x8; n++){
+      address_to[offset + 2*n] = address_from[m + 2*n] // two bytes copied
+    }
+    for (n = 0; n < 0x8; n++){
+      address_to[offset + 2*n + 0x10] = address_from[m + n + 0x10] & 0x00FF // two bytes copied
+    }
+    m += 0x18;
+  }
+  else {
+    for (n = 0; n < 0x10; n++){
+      address_to[offset + 2*n] = address_from[m + 2*n] // two bytes copied
+    }
+    m += 0x20;
+
+  }  
+}
+offset += 0x20;
+}
+
+i = 0;
+base_address += 0x200;
+}
 ```
 
-During glitch:
-* $8250 = 0x00, so the following BCC is always executed:
-```
-C1/222F:	2E5082  	ROL $8250
-C1/22AA:	9005    	BCC $22B1
-```
+Test with Geiger's debugger, during glitch:
 * $8251 = 0x10
 * $8252 = 0x04
 * $8253 = 0xFF
