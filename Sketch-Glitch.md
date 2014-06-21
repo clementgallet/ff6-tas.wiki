@@ -91,9 +91,10 @@ $0004                               Size template
 * $8251: constant, set as sprite width
 * $8252: loop decrementor, set as sprite width
 * $8253: loop decrementor, set as sprite height
-* $8254: loop incrementor, set as 0, incremented by 0x18 or 0x20
+* $8254: loop incrementor, set as 0, incremented by 0x18 or 0x20, two bytes
 * $8256: width/8
 * $8257: height/8
+* $8259: array of 0x200 elements? set to 0xFF in `C1/3E72`
 * $2000: group formation mould index?
 * $61: how a specific enemy in a specific mould is shifted when displayed (see `C1/205A`)
 * $64: $81A8 * 8 (temp?)
@@ -303,3 +304,7 @@ $C1/2258 92 10       STA ($10)  [$7E:70DF]   A:68DF X:00C2 Y:0FC0 P:envmxdIzc
 $C1/2233 5A          PHY                     A:0001 X:00FE Y:01E0 P:envMxdIZC
 => X = 0x00FE
 ```
+
+***
+
+### Function C1/3E72 - Fill $8259+ based on mould number
