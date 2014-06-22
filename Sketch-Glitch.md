@@ -128,13 +128,13 @@ for (X=0; X<0x20; X++)
 
 if ($81AC & 0x40) == 0 // 8-High Monster
 {
-  X = $81AA * 8 + $D2A820 (contains 0xA822)
+  X = $81AA * 8 + $D2A820 // contains 0xA824
   for (Y = 0; Y < 0x10; Y += 2, X++)
     $(822D+Y) = $(D20000+X)
 }
 else // 16-High Monster
 {
-  X = $81AA * 32 + $D2A822
+  X = $81AA * 32 + $D2A822 // contains 0xAC24
   for (Y = 0; Y < 0x20; Y++, X++)
     $(822D+Y) = $(D20000+X)
 }
