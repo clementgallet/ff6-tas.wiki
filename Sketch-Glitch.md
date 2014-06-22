@@ -167,25 +167,24 @@ $0004                               Size template
 
 ### Relevant addresses in normal conditions
 
-* $81A8: tile pointer
+* $81A8-$81A9: encode the sprite location in memory
 * $81AA: index to map used
 * $81AB: Stencil bit
-* $81AC: first bit is 8-bit or 16-bit bitmap, rest is ??? (comes from $D27002+5*enemy_id)
+* $81AC: first bit is 8-bit or 16-bit color, rest is ??? (comes from $D27002+5*enemy_id)
 * $824D: loop decrementor, inited as 0x10
 * $824E: loop incrementor, inited as 0, incremented by 2, used as index X for next two variables:
-* $824F: temp for $822E,X, shifted left every loop iteration
-* $8250: temp for $822D,X, rotated left every loop iteration
+* $824F-$8250: temp for $822D,X-$822E,X, shifted left every loop iteration, if highest bit is set, do the copy
 * $8251: constant, set as sprite width
 * $8252: loop decrementor, set as sprite width
 * $8253: loop decrementor, set as sprite height
-* $8254: loop incrementor, set as 0, incremented by 0x18 or 0x20, two bytes
+* $8254-$8255: loop incrementor, set as 0, incremented by 0x18 or 0x20 depending on color depth
 * $8256: width/8
 * $8257: height/8
 * $8259: tiles offsets, array of 0x198 elements. Set in `C1/3E72`
-* $2000: group formation mold index?
+* $83F1, $8589, $8721: modified copies of $8259
+* $2000: group formation mold index
 * $61: how a specific enemy in a specific mold is shifted when displayed (see `C1/205A`)
-* $64: $81A8 * 8 (temp?)
-* $66: $81A9 * 32 (temp?)
+* $64-$66: actual pointer to the beginning of the monster sprite, computed from $81A8 and $81A9
 
 ***
 
