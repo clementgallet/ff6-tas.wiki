@@ -111,9 +111,9 @@ $0004                               Size template
 * $8254: loop incrementor, set as 0, incremented by 0x18 or 0x20, two bytes
 * $8256: width/8
 * $8257: height/8
-* $8259: array of 0x200 elements? set to 0xFF in `C1/3E72`
-* $2000: group formation mould index?
-* $61: how a specific enemy in a specific mould is shifted when displayed (see `C1/205A`)
+* $8259: tiles offsets, array of 0x198 elements. Set in `C1/3E72`
+* $2000: group formation mold index?
+* $61: how a specific enemy in a specific mold is shifted when displayed (see `C1/205A`)
 * $64: $81A8 * 8 (temp?)
 * $66: $81A9 * 32 (temp?)
 
