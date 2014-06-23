@@ -38,7 +38,7 @@ During battle startup, the spell list is compressed and stored for each characte
 3. Aiming byte (from $C46AC0 + 14*spell_id)
 4. Spell MP cost (from $C46AC5 + 14*spell_id)
 
-Here is the content of the spell availability byte:
+Here is the content of the spell aiming byte:
 * Bit 0 = Cursor Moveable
 * Bit 1 = One Side Only
 * Bit 2 = Autoselect both parties
