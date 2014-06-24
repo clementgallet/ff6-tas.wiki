@@ -12,6 +12,8 @@ Each function increments `$BE` by 1 and looks at the RNG table with offset `$BE`
 
 ### Content of the init battle function (`C2/23ED`) which involved RNG
 
+TODO: Read this http://www14.brinkster.com/assassin17/guides/00BE-results.txt !!!
+
 * initialise `$BE` as frame counter (`$021E`) * 4 (4, 8,...,240)
 * load battle formation (`C2/30E8`): adds [0..3] to battle formation (`$11E0`), incrementing `$BE` by 1
 * get a random number for each entity for periodic damage/healing, incrementing `$BE` by 10
