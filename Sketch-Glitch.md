@@ -418,6 +418,7 @@ int formation_offset = formation_number * 0xF;
 char mould_index = formation_array[formation_offset] >> 4; // $2000
 char enemy_presence = formation_array[formation_offset+1] & 0x3F; // $61AA, xx654321
 char* enemy_id = formation_array[formation_offset+2]
+/* How $2001,X , containing enemy id, is filled? Maybe somewhere in C2/5072 since it erased the array */
 
 for (i=0; i<6; i++) if ((enemy_presence >> i) & 1){
 tbc...
