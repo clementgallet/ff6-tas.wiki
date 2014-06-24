@@ -389,6 +389,16 @@ $C1/2233 5A          PHY                     A:0001 X:00FE Y:01E0 P:envMxdIZC
 
 ***
 
+### Function during battle startup finding formation, mold, and filling everything
+
+(not in order)
+* C1/0E86: Set mold and enemies coordinates from battle formation
+* C1/205A: Get monster palette index, 8 vs. 16 color flag, stencil flag [set for large bitmaps],
+ and tile map index.  Get tile width and height for formation mold slot.  Calculate
+ tile bank pointer, and memory offset of where to start outputting monster's sprite.
+* C1/211F: For a monster, save computed width and height
+* C1/3E72: Fill mold monsters disposition on the screen, including flipped monsters sprites
+
 ### Function C1/3E72 - Fill $8259+ based on mold number
 
 ```c
@@ -449,3 +459,4 @@ for (char sprite_off = 0; sprite_off < 0x198; sprite_off += 4){
 
 /* The rest does not matter. Mainly, it's the same with heigth instead of width and copy to sprite_infos3 and sprite_infos4 */
 ```
+
