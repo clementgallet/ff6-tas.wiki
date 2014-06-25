@@ -21,51 +21,11 @@ C2:F5F1 22 D1 24 C1     JSL $C124D1
 C2:F5F5 4C 09 F8        JMP $F809
 ```
 
-When the sketch misses, instruction `LDA ($76),Y` (loaded from `7E:2D71` according to masterZed) contains 0xff instead of some low values (probably the enemy number, from 0 to 5). So `LDA $2001,X` is fetching the 16-bit integer `$7E:20FF - $7E:2100` which was supposed to contain the corresponding enemy sprite id. `$7E:20FF` contains information about the usability of the 28th spell (was used/available). `$7E:2100` contains the aiming byte of the 28th spell. In an example of working sketch glitch conditions, the 16-bit integer `$7E:20FF - $7E:2100` is 0x417f.
+When the sketch misses, instruction `LDA ($76),Y` (loaded from `7E:2D71` according to masterZed) contains 0xFF instead of the enemy slot number (from 0 to 5). So `LDA $2001,X` is fetching the 16-bit integer `$7E:20FF - $7E:2100` which is in the middle of the [[spell table|Battle spell table]]. `$7E:20FF` contains information about the usability of the 28th spell (was used/available). `$7E:2100` contains the aiming byte of the 28th spell. In an example of a working sketch glitch, the 16-bit integer `$7E:20FF - $7E:2100` is 0x417f.
 
 The function `C1/24D1` and sub-functions are executed with X = 0x417F. X is used as an offset for many memory fetches, which will generate many mistakes. The main mistake will be to set the height of the enemy sprite to 0. Then, during a double loop to copy the enemy sprite from one place to another, the number of iterations of the loop will be 255, because the height will first be decreased by one (0 - 1 = 255) and the loop will stop when the height is zero.
 
 The size template is taken as the address t = $(D27004 + (X << 2) + X). For X = 0x417F, the address becomes $D2B77F so t = 0xFE. Then, the disposition of tiles in the enemy sprite is extracted starting address D = $(D2AC24 + 32 * t) = $D2DDC0. The height is then computed from the number of consecutive non-empty values in [D,D+0x20]. However, $D2DDC0 = 0 so it sets the height to 0.
-
-***
-
-### What's in this battle spell table?
-
-During battle startup, the spell list is compressed and stored for each character. The table starts at `$208E` and each spell (and lores also) takes 4 bytes:
-
-1. Spell id
-2. Spell availability (see function `C2/5763`).
-3. Aiming byte (from $C46AC0 + 14*spell_id)
-4. Spell MP cost (from $C46AC5 + 14*spell_id)
-
-Here is the content of the spell aiming byte:
-* Bit 0 = Cursor Moveable
-* Bit 1 = One Side Only
-* Bit 2 = Autoselect both parties
-* Bit 3 = Autoselect one party
-* Bit 4 = Auto Confirm
-* Bit 5 = Manual Party Select
-* Bit 6 = Cursor Start on Enemy
-* Bit 7 = Randomize selection
-
-Here is the list of all aiming bytes available and the corresponding spells:
-* `0b00000000` (Self): Warp
-* `0b00000001` (Allies or enemies, single): Safe, Haste, Bserk, Rflect, Shell, Vanish, Life, Life 2
-* `0b00000010` (Self): Quick
-* `0b00000011` (Allies, single target): Antdot, Remedy, Regen, Life 3
-* `0b00000100` (Allies and enemies, multi target): Quake, W Wind, Merton
-* `0b00100001` (Allies or enemies, single or multi target): Float, Cure, Cure 2, Cure 3
-* `0b00101001` (Allies or enemies, multi or single target): Haste 2
-* `0b01000001` (Enemies or allies, single target): Poison, Drain, Break, Doom, Pearl, Flare, Scan, Slow, Rasp, Mute, Sleep, Muddle, Stop, Imp, Osmose, Dispel
-* `0b01000011` (Enemies, single target): Demi
-* `0b01100001` (Enemies or allies, single or multi target): Fire, Ice, Bolt, Fire 2, Ice 2, Bolt 2, Bio, Fire 3, Ice 3, Bolt 3
-* `0b01101001` (Enemies or allies, multi or single target): Slow 2
-* `0b01101010` (Enemies, multi target, cancel if press right?): X-Zone
-* `0b01101110` (Enemies, multi target): Quartr, Meteor, Ultima
-
-At the battle startup and after each turn, function `C2/083F` is called. For a given entity, if his Imp status is toggled, the attack/spell costs him MP to cast, or the attack itself affects his MP because he's a target [or the caster, if it's a draining attack]), then it updates availability of entries on Esper, Magic and Lore menus (function `C2/5763`).
-
-In function `C2/5763`, carry is set if Imped and spell not Imp, or insufficient MP. Then, spell availability is rotated right, putting the carry in bit 7.
 
 ***
 
