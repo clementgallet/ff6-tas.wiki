@@ -129,7 +129,7 @@ Many addresses in RAM are overwritten, including item list, spell list, equipmen
 
 ### Item list
 
-In-battle item list (`$26AD - $2BAD`) is computed from item list ($1869 - $1A68) during battle startup in function `C2/546E`. Each item in the in-battle item list takes 5 bytes.
+In-battle item list (`$2686 - $2B85`), first arm equipment (`$2B86 - $2B99`) and second arm equipment (`$2B9A - $2BAD`) are computed from item list (`$1869 - $1A68`) and character data (`$1600 - $184F`) during battle startup in function `C2/546E`. Each element takes 5 bytes.
 
 ```
 In-battle item list
