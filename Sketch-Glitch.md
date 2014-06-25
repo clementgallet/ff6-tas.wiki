@@ -123,19 +123,33 @@ Because the enemy sprite height will be 0 in case of the glitch, the reads on ta
 
 ***
 
-## How $8259+ is filled?
+## Consequences of the glitch
 
-### Relevent functions during battle startup finding formation, mold, and filling everything
+Many addresses in RAM are overwritten, including item list, spell list, equipments.
 
-(not in order)
-* C1/0E86: Set mold and enemies coordinates from battle formation
-* C1/257C: For each slot of a mold, check if there is an actual monster and call C1/205A, C1/211F, C1/22A5 if so
-* C1/205A: Get monster palette index, 8 vs. 16 color flag, stencil flag [set for large bitmaps],
- and tile map index.  Get tile width and height for formation mold slot.  Calculate
- tile bank pointer, and memory offset of where to start outputting monster's sprite.
-* C1/211F: For a monster, save computed width and height
-* C1/22A5: Copy the monster's sprite from ROM to RAM
-* C1/3E72: Fill mold monsters disposition on the screen, including flipped monsters sprites
-* From 
+### Item list
 
-***
+In-battle item list (`$26AD - $2BAD`) is computed from item list ($1869 - $1A68) during battle startup in function `C2/546E`. Each item in the in-battle item list takes 5 bytes.
+
+```
+In-battle item list
+$0000     Item id
+$0001     Item flags
+          08: Is a shield
+          10: Is a weapon
+          20: Can be thrown
+          40: Is a tool
+          80: Usable as an item in battle
+$0002     Item targeting
+          01: Affects single ally or enemy        10: Auto-accept default selection
+          02: Affects enemies or allies only      20: Multiple selection possible
+          04: Affects all allies and enemies      40: Enemy selected by default
+          08: Affects all allies or all enemies   80: Random selection among all enemies and allies
+$0003     Item quantity
+$0004     Item equipability
+          01: Onscreen character 0 can't equip item
+          02: Onscreen character 1 can't equip item
+          04: Onscreen character 2 can't equip item
+          08: Onscreen character 3 can't equip item
+
+```
