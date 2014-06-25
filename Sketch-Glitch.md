@@ -94,7 +94,9 @@ List of potential distinct glitch effect based on Spell aiming and availability.
 After that the integer `$7E:20FF - $7E:2100` has been wrongly interpreted as the enemy id, the following occurs:
 * [[Function C1/24F5]] is gathering information in the ROM about sprite properties of the enemy.
 * [[Function C1/215F]] is setting the array `$822D - $824C` which is supposed to contain the disposition of tiles in the enemy sprite. It also computes the enemy sprite width and height.
-* [[Function C1/22A5]] is copying the tiles from ROM to RAM at the right places
+* [[Function C1/22A5]] is copying the tiles from ROM to RAM at the right places based on `$822D - $824C`
+
+Because the enemy sprite height will be 0 in case of the glitch, the reads on table `$822D - $824C` will go well over `$824C`, so we need to determine how further addresses are set. Addresses $824C to $8258 are temporary variables used in the previous functions, but addresses $8258+ are set during the battle startup, based on the formation mold in [[Function C1/3E72]].
 
 ***
 
@@ -149,80 +151,3 @@ $0004                               Size template
 * From 
 
 ***
-
-```c
-
-short formation_number; // $11E0
-char* formation_array; // $CF6200
-
-/* From function C1/0E86 */
-int formation_offset = formation_number * 0xF;
-char mould_index = formation_array[formation_offset] >> 4; // $2000
-char enemy_presence = formation_array[formation_offset+1] & 0x3F; // $61AA, xx654321
-char* enemy_id = formation_array[formation_offset+2]
-/* How $2001,X , containing enemy id, is filled? Maybe somewhere in C2/5072 since it erased the array */
-
-for (i=0; i<6; i++) if ((enemy_presence >> i) & 1){
-tbc...
-```
-
-### Function C1/3E72
-
-```c
-char sprite_infos1[0x6][0x44]; // $8259
-char sprite_infos2[0x6][0x44]; // $83F1
-char sprite_infos3[0x6][0x44]; // $8589
-char sprite_infos4[0x6][0x44]; // $8721
-char* mold_pointers; // $C2C4A4
-char* grid_infos; // $C2B9E7
-
-char mold_number; // $2000
-
-char grid_i = 0;
-
-zeroing(sprite_infos1);
-zeroing(sprite_infos2);
-zeroing(sprite_infos3);
-zeroing(sprite_infos4);
-
-char mold_offset = 0xC * mold_number // $26
-mold_pointer = *(short)(mold_pointers + mold_offset);
-
-for (char enemy = 0; enemy < 0x6; enemy++) { // 6 - $16
-  char hor_offset = *(char)(mold_pointer); // $18
-  mold_pointer++;
-  char vert_offset = *(char)(mold_pointer); // $19
-  mold_pointer++;
-
-  while (*(char)(mold_pointer) >= 0) {
-    char grid_pos = *(char)(mold_pointer)
-    sprite_infos1[enemy][grid_i++] = *(grid_infos + 4*grid_pos) - hor_offset;
-    sprite_infos1[enemy][grid_i++] = *(grid_infos + 4*grid_pos + 1) - vert_offset;
-    sprite_infos1[enemy][grid_i++] = *(grid_infos + 4*grid_pos + 2);
-    sprite_infos1[enemy][grid_i++] = *(grid_infos + 4*grid_pos + 3);
-    mold_pointer++;
-  }
-  sprite_infos1[enemy][grid_i++] = *(char)(mold_pointer);
-}
-
-copyto(sprite_infos1,sprite_infos2);
-copyto(sprite_infos1,sprite_infos3);
-copyto(sprite_infos1,sprite_infos4);
-
-char *enemy_width // $812F
-
-char t = 0; // $14
-for (char sprite_off = 0; sprite_off < 0x198; sprite_off += 4){
-  char s = 0x11; // $12
-  char width = *(enemy_width+2*t) * 8; // $10
-  t++;
-  loc_sprite = *(sprite_infos1 + sprite_off);
-  if ( loc_sprite != 0xFF ) {
-    loc_sprite = (loc_sprite ^ 0xFF) - 0x20 + width;
-  }
-  *(sprite_infos2 + sprite_off) = loc_sprite;
-  *(sprite_infos4 + sprite_off) = loc_sprite;
-}
-
-/* The rest does not matter. Mainly, it's the same with heigth instead of width and copy to sprite_infos3 and sprite_infos4 */
-```
