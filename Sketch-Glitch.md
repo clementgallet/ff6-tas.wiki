@@ -92,23 +92,11 @@ List of potential distinct glitch effect based on Spell aiming and availability.
 ### More details
 
 After that the integer `$7E:20FF - $7E:2100` has been wrongly interpreted as the enemy id, the following occurs:
-* [[Function C1/24F5]] is gathering information in the ROM about sprite properties of the enemy.
+* [[Function C1/24F5]] is gathering information in the ROM about the monster [[visual specifications]].
 * [[Function C1/215F]] is setting the array `$822D - $824C` which is supposed to contain the disposition of tiles in the enemy sprite. It also computes the enemy sprite width and height.
 * [[Function C1/22A5]] is copying the tiles from ROM to RAM at the right places based on `$822D - $824C`
 
 Because the enemy sprite height will be 0 in case of the glitch, the reads on table `$822D - $824C` will go well over `$824C`, so we need to determine how further addresses are set. Addresses $824C to $8258 are temporary variables used in the previous functions, but addresses $8258+ are set during the battle startup, based on the formation mold in [[Function C1/3E72]].
-
-***
-
-Range `D27000-D2777F` contains monster visual specifications (384 elements, 5 bytes each). The structure of this table is:
-
-```
-Monster Graphics Specifications:
-$0000-$0001                         Pointer to graphic data
-$0002                               ?
-$0003                               Palette index
-$0004                               Size template
-```
 
 ***
 
