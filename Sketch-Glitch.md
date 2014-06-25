@@ -89,27 +89,12 @@ List of potential distinct glitch effect based on Spell aiming and availability.
 
 ***
 
-### Then what?
+### More details
 
-Tree of called functions and variables that are possibly corrupted:
-* `C1/24D1`
-  * `C1/2020`
-    * erase $AE3F -> $CE3F I think...?
-  * `C1/24F5`
-    * corrupt $6169 (16-bits), $81A8 (16-bits), $81AA, $81AB, $81AC, $64, $66
-    * `C1/210B`
-  * `C1/24E5`
-    * `C1/215F`
-      * erase $822D -> $824D ?
-      * rewrite $822D -> $824D from $D20000,X (possible garbage data)
-  * `C1/22A5`
-    * `C1/2209`
-	  * corrupt $8250, $824F
-    * `C1/2233`
-      * copy bytes from address in $64 + $8254 (not corrupted?) to address in $61 (corrupted?)
-	* loop those two functions $8252 times
-	* loop the loop $8253 times, each time adding 0x0200 to $61
-
+After that the integer `$7E:20FF - $7E:2100` has been wrongly interpreted as the enemy id, the following occurs:
+* [[Function C1/24F5]] is gathering information in the ROM about sprite properties of the enemy.
+* [[Function C1/215F]] is setting the array `$822D - $824C` which is supposed to contain the disposition of tiles in the enemy sprite. It also computes the enemy sprite width and height.
+* [[Function C1/22A5]] is copying the tiles from ROM to RAM at the right places
 
 ***
 
@@ -141,56 +126,10 @@ $0004                               Size template
 * $8256: width/8
 * $8257: height/8
 * $8259: tiles offsets, array of 0x198 elements. Set in `C1/3E72`
-* $83F1, $8589, $8721: modified copies of $8259
+* $83F1, $8589, $8721: flipped copies of $8259
 * $2000: group formation mold index
-* $61: how a specific enemy in a specific mold is shifted when displayed (see `C1/205A`)
-* $64-$66: actual pointer to the beginning of the monster sprite, computed from $81A8 and $81A9
-
-***
-
-### Function C1/215F
-
-```cpp
-
-for (X=0; X<0x20; X++)
-  $(822D+X) = 0;
-
-if ($81AC & 0x40) == 0 // 8-High Monster
-{
-  X = $81AA * 8 + $D2A820 // contains 0xA824
-  for (Y = 0; Y < 0x10; Y += 2, X++)
-    $(822D+Y) = $(D20000+X)
-}
-else // 16-High Monster
-{
-  X = $81AA * 32 + $D2A822 // contains 0xAC24
-  for (Y = 0; Y < 0x20; Y++, X++)
-    $(822D+Y) = $(D20000+X)
-}
-
-/* Get the OR of all elements in $822D - $824D */
-Z = 0;
-for (X=0; X<0x20; X+=2)
-{
-  if ($(822D+X) == 0)
-    break;
-  Z = Z | $(822D+X);
-}
-
-Z = (Z >> 8) & (Z & 0x00FF << 8); // swap low and high bytes in Z
-
-// Set $12 to be the position of the lowest 1 in Z?
-for (Y = 0; Y < 0x10; Y++){
-  Z <<= 1;
-  if (Z >= 0x10000){ // Carry set
-    Z -= 0x10000;
-    $12 = Y;
-}
-
-$8253 = min(X, $8257); // Yes, the X from before. It probably contains the size of the array $822D - $824D
-$8251 = $8252 = min($12, $8256);
-$824D = $824E = 0;
-```
+* $61-$62: RAM address to copy the sprite to
+* $64-$66: actual pointer to the beginning of the monster sprite in ROM
 
 ***
 
