@@ -153,3 +153,18 @@ $0004     Item equipability
           08: Onscreen character 3 can't equip item
 
 ```
+
+### Digging into ACE
+
+How to jump into RAM? IRQ and NMI pointers are stored into RAM, including the bank. Could we rewrite them?
+
+```
+C3/00C8:	A28713  	LDX #$1387
+C3/00CB:	8E0115  	STX $1501      (set NMI to C3/1387)
+C3/00CE:	A2C713  	LDX #$13C7
+C3/00D1:	8E0515  	STX $1505      (set IRQ to C3/13C7)
+C3/00D4:	A9C3    	LDA #$C3
+C3/00D6:	8D0315  	STA $1503
+C3/00D9:	8D0715  	STA $1507
+C3/00DC:	60      	RTS
+```
