@@ -171,7 +171,7 @@ C3/00DC:	60      	RTS
 
 Some pointers are stored in RAM as long (with bank), so a potential entry point to execute RAM:
 ```
-C1/0FB4: DC 60 A2     JMP [$A260]   Real opcode
+C1/0FB4: DC 60 A2     JMP [$A260]   Wronge opcode parsing
 C1/B77D: DC BB 87     JMP [$87BB]   Data
 C1/DAB7: DC 9B DC     JMP [$DC9B]   Data
 C2/6D22: DC 55 7B     JMP [$7B55]   Data
