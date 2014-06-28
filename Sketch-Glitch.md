@@ -156,7 +156,7 @@ $0004     Item equipability
 
 ### Magic list
 
-The [[battle spell list]] can be overwritten and new spells can be cast like enemy attacks, blitz, sword techs, desperation attacks, etc.
+The [[spell table|Battle spell table]] can be overwritten and new spells can be used like enemy attacks, blitz, sword techs, desperation attacks, etc.
 
 ### Command lists
 
