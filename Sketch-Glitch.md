@@ -129,7 +129,7 @@ Many addresses in RAM are overwritten, including item list, spell list, equipmen
 
 ### Item list
 
-In-battle item list (`$2686 - $2B85`), first arm equipment (`$2B86 - $2B99`) and second arm equipment (`$2B9A - $2BAD`) are computed from item list (`$1869 - $1A68`) and character data (`$1600 - $184F`) during battle startup in function `C2/546E`. Each element takes 5 bytes.
+In-battle item list (`$2686 - $2B85`), first arm equipment (`$2B86 - $2B99`) and second arm equipment (`$2B9A - $2BAD`) are computed from item list (`$1869 - $1A68`) and character data (`$1600 - $184F`) during battle startup in function `C2/546E`. Each element takes 5 bytes. After the battle, the in-battle item list and equiped weapons/shields will be stored.
 
 ```
 In-battle item list
@@ -152,6 +152,19 @@ $0004     Item equipability
           04: Onscreen character 2 can't equip item
           08: Onscreen character 3 can't equip item
 
+```
+
+### Magic list
+
+The [[battle spell list]] can be overwritten and new spells can be cast like enemy attacks, blitz, sword techs, desperation attacks, etc.
+
+### Command lists
+
+Commands can be overwritten by certain formation molds. In-battle commands are stored starting `$202E`, taking 3 bytes per character per slot:
+```
+$0000     Command id
+$0001     Command availability (bit 7 set is command available, same as for magic?)
+$0002     Command aiming
 ```
 
 ### Digging into ACE
