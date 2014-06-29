@@ -1,5 +1,5 @@
 List of commands you can obtain with aiming byte 0x41 and mold 4:
-32, 44, 56, 65, 86, 92, 96, 109, 129, 152, 172, 173, 231, 255
+32, 44, 56, 65, 86, 92, 96, 109, 114, 129, 134, 140, 152, 172, 173, 231, 232, 251, 255
 
 
 ### Command 56 and 109: jump to C2/20E2
@@ -91,4 +91,50 @@ C2/FED7: 41 3F        EOR ($3F,X)
 C2/FED9: 3C 39 36     BIT $3639,X
 C2/FEDC: 33 31        AND ($31,S),Y
 ...
+```
+
+### Command 114: jump to C2/F086
+
+```
+Jump into data
+$C2/F086 C1 20       CMP ($20,x)
+$C2/F088 87 FA       STA [$FA]
+$C2/F08A EE B0 62    INC $62B0
+$C2/F08D 60          RTS
+```
+
+### Command 251: jump to C2/11B0
+
+```
+Jump into Advance Wait Timer function
+$C2/11B0 77 4E       ADC [$4E],y
+back to normal code
+$C2/11B2 A9 20       LDA #$20
+$C2/11B4 1D A0 3A    ORA $3AA0,x
+$C2/11B7 9D A0 3A    STA $3AA0,x
+$C2/11BA 60          RTS
+```
+
+### Command 232: jump to C2/1D55
+
+```
+Jump into command pointers
+$C2/1D55 2C 1D 40    BIT $401D
+$C2/1D58 1C 3F 1C    TRB $1C3F
+$C2/1D5B 3B          TSC
+$C2/1D5C 1C 5E 1C    TRB $1C5E
+$C2/1D5F 70 1C       BVS $1C    [$1D7D]
+$C2/1D61 B7 1B       LDA [$1B],y
+$C2/1D63 C8          INY
+$C2/1D64 1B          TCS
+$C2/1D65 D7 1B       CMP [$1B],y
+$C2/1D67 26 1C       ROL $1C
+$C2/1D69 2C 1D 86    BIT $861D
+$C2/1D6C 1C 9C 1C    TRB $1C9C
+$C2/1D6F 90 1C       BCC $1C
+$C2/1D71 C6 1C       DEC $1C
+$C2/1D73 BA          TSX
+$C2/1D74 1C CC 1C    TRB $1CCC
+$C2/1D77 DC 1C E4    JML [$E41C]     Maybe jump to RAM!!!
+$C2/1D7A 1C FA 1C    TRB $1CFA
 ```
