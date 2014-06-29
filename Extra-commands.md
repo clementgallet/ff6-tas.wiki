@@ -43,3 +43,16 @@ C2/FCAD: 82 5A B3     BRL $C0B00A
 C2/FCB0: 5C D7 5E EB  JMP $EB5ED7
 C2/FCB4: 60           RTS 
 ```
+
+### Command 255: jump to C2/FFA9
+
+```
+Jump in the middle of the decompression routine
+$C2/FFA9 FE B7 F3    INC $F3B7,x[$00:F3EB]   A:0000 X:0034 Y:0800 P:envMxDIZC
+back to normal code
+$C2/FFAC 85 FF       STA $FF    [$00:00FF]   A:0000 X:0034 Y:0800 P:envMxDIZC
+$C2/FFAE C8          INY                     A:0000 X:0034 Y:0800 P:envMxDIZC
+$C2/FFAF 46 FF       LSR $FF    [$00:00FF]   A:0000 X:0034 Y:0800 P:envMxDIZC
+$C2/FFB1 90 11       BCC $11    [$FFC4]      A:0000 X:0034 Y:0800 P:envMxDIZC
+...
+```
