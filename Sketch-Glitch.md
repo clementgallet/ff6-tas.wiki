@@ -167,6 +167,8 @@ $0001     Command availability (bit 7 set is command available, same as for magi
 $0002     Command aiming
 ```
 
+For mold 2 and aiming byte 0x41, here is the [[list of commands|Extra commands]] you can obtain.
+
 ### Digging into ACE
 
 How to jump into RAM? IRQ and NMI pointers are stored into RAM, including the bank. Could we rewrite them?
