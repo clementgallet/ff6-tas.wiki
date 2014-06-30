@@ -123,3 +123,21 @@ $626B $626C $626D $626E $626F $6270 $6271 $6272    (id) Weapon
   37    37    1F    00    78    04    A4    00     (5A) Buckler
   38    38    1F    00    78    03    A4    00     (5B) Heavy Shld
 ```
+
+A glitch can happen here, when trying to jump to a subroutine based on `$6270`:
+
+```
+C1/C269:	AD7062  	LDA $6270		(from only C1/C1E0)
+C1/C26C:	297F    	AND #$7F
+C1/C26E:	0A      	ASL A
+C1/C26F:	AA      	TAX 
+C1/C270:	7C73C2  	JMP ($C273,X)
+
+Pointers to code
+
+C1/C273:	86C2		(00)    	
+C1/C275:	99C2		(01)
+C1/C277:	7DC2    	(02)	
+C1/C279:	12C3    	(03)
+C1/C27B:	73C3    	(04)
+```
