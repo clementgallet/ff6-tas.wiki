@@ -11,7 +11,7 @@ C1/7CDD:	AA      	TAX
 C1/7CDE:	7CE97C  	JMP ($7CE9,X)	(Jump to function for player Command)
 ```
 
-List of jumping functions from command id:
+List of jumping functions from command id (* denotes a available command with aiming byte 41 and mold 4)
 ```
  Command 30          Function C1/419C
 *Command 31          Function C1/9C2F
@@ -110,4 +110,5 @@ List of jumping functions from command id:
 *Command 124          Function C1/9935
  Command 125          Function C1/7A74
 *Command 126          Function C1/C8E8
-*Command 127          Function C1/C6C8```
+*Command 127          Function C1/C6C8
+```
