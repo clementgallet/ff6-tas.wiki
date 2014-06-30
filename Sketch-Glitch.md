@@ -29,66 +29,6 @@ The size template is taken as the address t = $(D27004 + (X << 2) + X). For X = 
 
 ***
 
-List of potential distinct glitch effect based on Spell aiming and availability. **Common spells in bold**.
-* **Template 1-173 to 1-19D (zeros): (3,14), (2,76), (2,B8), (2,62), (2,82), (3,12), (2,42), (1,D0), (2,E6), (1,B6), (1,B2), (3,1A), (3,42), (3,B8), (3,D2), (3,D4), (3,EE), (4,8), (4,18), (4,20), (4,3E), (4,BA), (4,D4), (21,23), (21,25), (21,34), (21,35), (21,5D), (21,5F), (21,63), (21,D5), (29,E), (29,19), (29,3B), (29,3E), (29,49), (29,72), (29,79), (41,1), (41,E), (41,1B), (41,28), (41,35), (41,3D), (41,4F), (41,57), (41,5C), (41,64), (41,69), (41,71), (41,83), (41,90), (41,A5), (41,AA), (41,B7), (41,BF), (41,C4), (41,D1), (41,D2), (41,E6), (43,9), (43,16), (43,23), (43,2B), (43,30), (43,95), (43,A1), (61,C), (61,2E), (61,3C), (61,54), (61,9C), (61,C8), (61,CA), (69,38), (69,52), (69,6A), (69,72), (69,AE), (69,F0), (6A,36), (6A,52), (6A,56), (6A,7A), (6A,A8), (6A,CE), (6A,D4), (6E,8), (6E,3C), (6E,82), (6E,9A), (6E,EC)**
-* Template 0-8F: (2,40), (69,68), (69,88)
-* Template 0-97: (69,DA)
-* **Template 0-9B: (43,CC)**
-* Template 0-9F: (6E,46)
-* Template 0-A3: (4,62)
-* **Template 0-A7: (61,44)**
-* Template 0-AB: (2,FE), (6E,92)
-* Template 0-AE: (4,34)
-* Template 0-AF: (29,40), (69,B2)
-* **Template 0-B6: (43,E0)**
-* Template 0-B7: (2,80)
-* Template 0-BA: (4,8A)
-* **Template 0-BE: (43,F0)**
-* Template 0-BF: (4,F4), (6E,80)
-* Template 0-C3: (2,F2), (6E,68)
-* **Template 0-C6: (3,2C), (69,7A), (6A,86), (6E,9C)**
-* Template 0-C7: (2,2E), (2,DE), (4,32), (69,78), (6A,EE)
-* Template 0-CB: (2,AA)
-* Template 0-D3: (6E,C2)
-* **Template 0-DB: (1,D8), (6A,3A)**
-* Template 0-DF: (4,4A), (6A,C2), (6A,FA), (6E,20)
-* Template 0-E3: (69,A8)
-* Template 0-107: (4,10), (69,28), (69,92)
-* Template 0-10B: (4,4C)
-* **Template 0-10F: (3,17), (21,2C)**
-* Template 0-112: (6E,96)
-* Template 0-113: (2,7)
-* Template 0-116: (2,2F)
-* Template 0-117: (4,A0)
-* Template 0-11B: (2,37), (4,57)
-* **Template 0-11F: (3,80), (3,E7), (21,7C), (69,E4)**
-* **Template 0-12D: (1,D9), (3,11), (3,A9), (69,F9), (6E,D9)**
-* Template 0-12E: (4,4F), (6A,C4), (6E,97)
-* Template 0-133: (6A,34)
-* **Template 0-13B: (1,B8), (2,C0), (6E,C1)**
-* Template 0-13F: (29,4E), (29,59)
-* **Template 1-A6: (41,11), (41,67), (41,DC), (41,EF), (41,F2), (6A,58)**
-* **Template 1-B2: (41,31), (41,E1), (43,D), (43,17), (43,20), (6E,B4)**
-* **Template 1-BC: (3,68), (3,FA), (29,70), (61,46)**
-* **Template 1-CB: (3,72)**
-* Template 1-CC: (4,30)
-* **Template 1-CF: (3,FE)**
-* **Template 1-D0: (61,EE)**
-* **Template 1-DC: (61,B4), (69,D4)**
-* Template 1-E7: (29,A6)
-* **Template 1-F4: (3,C), (3,22)**
-* Template 1-F7: (2,D6), (29,23)
-* Template 1-F8: (29,28), (69,5A)
-* **Template 1-FE: (29,50), (29,80), (41,26), (41,36), (41,39), (41,48), (41,7C), (41,7F), (41,9E), (41,C8), (41,D5), (41,E2), (41,E4), (41,F4), (43,A), (43,24)**
-* **Template 1-129: (2,4C), (3,58)**
-* Template 1-16F: (2,E), (69,EA), (6E,D0)
-* **Template 1-170: (3,FC)**
-* **Template 1-19E: (41,1C), (41,B2), (41,CD), (41,D9), (41,FF)**
-* **Template 1-1CE: (2,F4), (61,B6)**
-* Template 1-1CF: (29,47), (29,5F)
-
-***
-
 ### More details
 
 After that the integer `$7E:20FF - $7E:2100` has been wrongly interpreted as the enemy id, the following occurs:
