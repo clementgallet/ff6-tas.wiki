@@ -110,4 +110,4 @@ List of jumping functions from command id (* denotes a available command with ai
 *Command 127          Function C1/C6C8
 ```
 
-Ideally, we want to jump near a jump instruction that can lead us away from bank C1, hopefully into RAM. To do so, we need long opcodes like JML (5C, DC) and JSL (22, FC)
+Ideally, we want to jump near a jump instruction that can lead us away from bank C1, hopefully into RAM. To do so, we need long opcodes like JML (5C, DC) and JSL (22)
