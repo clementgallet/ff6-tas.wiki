@@ -154,6 +154,10 @@ $0004     Item equipability
 
 ```
 
+### Non-weapon attacks
+
+The glitch can pop items in the inventory with equipping flags, or item directly in arm slots, making it possible to attack with them. Let's see in details what are the properties of these [[Objects as weapons]].
+
 ### Magic list
 
 The [[spell table|Battle spell table]] can be overwritten and new spells can be used like enemy attacks, blitz, sword techs, desperation attacks, etc.
