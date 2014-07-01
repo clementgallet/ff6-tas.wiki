@@ -377,3 +377,5 @@ $6270 % 128   Jump function
 7E            Function C1/0F8D
 7F            Function C1/607B
 ```
+
+If jumping to `C1/DAAA`, I can execute the instruction `C1/DAB7: DC 9B DC     JMP [$DC9B]`
