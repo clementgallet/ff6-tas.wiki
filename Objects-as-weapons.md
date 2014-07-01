@@ -304,6 +304,8 @@ $626B $626C $626D $626E $626F $6270 $6271 $6272    (id) Weapon
   FE    FE    A7    01    FD    00    F6    01     (FE) Dried Meat
 ```
 
+***
+
 A glitch can happen here, when trying to jump to a subroutine based on `$6270`:
 
 ```
@@ -320,4 +322,58 @@ C1/C275:	99C2		(01)
 C1/C277:	7DC2    	(02)	
 C1/C279:	12C3    	(03)
 C1/C27B:	73C3    	(04)
+```
+
+Here is where you will jump depending on the value of $6270:
+
+```
+$6270 % 128   Jump function
+05            Function C1/02A9
+07            Function C1/8D7B
+09            Function C1/A260
+0F            Function C1/8D02
+10            Function C1/7B0E
+1F            Function C1/6A38
+20            Function C1/02C9
+21            Function C1/0990
+25            Function C1/8013
+26            Function C1/BD09
+29            Function C1/0290
+2C            Function C1/496F
+31            Function C1/64EE
+33            Function C1/BD64
+38            Function C1/7EBD
+3D            Function C1/74CE
+3E            Function C1/DE9D
+3F            Function C1/9D74
+40            Function C1/74EE
+42            Function C1/D8D0
+44            Function C1/BD7A
+45            Function C1/6A35
+47            Function C1/459D
+4B            Function C1/05A9
+4E            Function C1/7B0F
+4F            Function C1/2060
+50            Function C1/BC89
+53            Function C1/AA0A
+57            Function C1/DAAA
+58            Function C1/08A0
+5D            Function C1/64FE
+5F            Function C1/9D6A
+61            Function C1/4E9D
+67            Function C1/CEBD
+68            Function C1/9D74
+6B            Function C1/E874
+6F            Function C1/FA20
+70            Function C1/35BD
+73            Function C1/6A45
+74            Function C1/1A1A
+76            Function C1/A26A
+77            Function C1/0202
+7A            Function C1/3C20
+7B            Function C1/A9C2
+7C            Function C1/8D05
+7D            Function C1/7B0E
+7E            Function C1/0F8D
+7F            Function C1/607B
 ```
