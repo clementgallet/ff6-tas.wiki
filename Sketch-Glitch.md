@@ -115,28 +115,6 @@ With the glitch, you can execute monster scripts as well as glitched commands. S
 
 ### Digging into ACE
 
-How to jump into RAM? IRQ and NMI pointers are stored into RAM, including the bank. Could we rewrite them?
-
-```
-C3/00C8:	A28713  	LDX #$1387
-C3/00CB:	8E0115  	STX $1501      (set NMI to C3/1387)
-C3/00CE:	A2C713  	LDX #$13C7
-C3/00D1:	8E0515  	STX $1505      (set IRQ to C3/13C7)
-C3/00D4:	A9C3    	LDA #$C3
-C3/00D6:	8D0315  	STA $1503
-C3/00D9:	8D0715  	STA $1507
-C3/00DC:	60      	RTS
-```
-
-Some pointers are stored in RAM as long (with bank), so a potential entry point to execute RAM:
-```
-C1/0FB4: DC 60 A2     JMP [$A260]   Wronge opcode parsing
-C1/B77D: DC BB 87     JMP [$87BB]   Data
-C1/DAB7: DC 9B DC     JMP [$DC9B]   Data
-C2/6D22: DC 55 7B     JMP [$7B55]   Data
-C2/78DC: DC FD 00     JMP [$00FD]   Data
-C2/7C30: DC 74 A4     JMP [$A474]   Data
-C2/7DEA: DC 1B FF     JMP [$FF1B]   Data
-C2/C43B: DC AF DC     JMP [$DCAF]   Data
-C2/F381: DC 80 60     JMP [$6080]   Data
-```
+Ideas to jump into RAM are:
+* Execute a long jump opcode (currently: [[JMP $DC9B]])
+* Execute RTL and pray
