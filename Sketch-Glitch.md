@@ -36,7 +36,7 @@ After that the integer `$7E:20FF - $7E:2100` has been wrongly interpreted as the
 * [[Function C1/215F]] is setting the array `$822D - $824C` which is supposed to contain the disposition of tiles in the enemy sprite. It also computes the enemy sprite width and height.
 * [[Function C1/22A5]] is copying the tiles from ROM to RAM at the right places based on `$822D - $824C`
 
-Because the enemy sprite height will be 0 in case of the glitch, the reads on table `$822D - $824C` will go well over `$824C`, so we need to determine how further addresses are set. Addresses $824C to $8258 are temporary variables used in the previous functions, but addresses $8258+ are set during the battle startup, based on the formation mold in [[Function C1/3E72]].
+Because the enemy sprite height will be 0 in case of the glitch, the reads on table `$822D - $824C` will go well over `$824C`, so we need to determine how further addresses are set. Addresses `$824C` to `$8258` are temporary variables used in the previous functions, but addresses `$8258+` are set during the battle startup, based on the formation mold in [[Function C1/3E72]].
 
 ***
 
@@ -79,7 +79,7 @@ $0001     Item flags
           10: Is a weapon
           20: Can be thrown
           40: Is a tool
-          80: Usable as an item in battle
+          80: Not usable as an item in battle
 $0002     Item targeting
           01: Affects single ally or enemy        10: Auto-accept default selection
           02: Affects enemies or allies only      20: Multiple selection possible
@@ -111,7 +111,7 @@ $0001     Command availability (bit 7 set is command available, same as for magi
 $0002     Command aiming
 ```
 
-For mold 2 and aiming byte 0x41, here is the [[list of commands|Extra commands]] you can obtain.
+With the glitch, you can execute monster scripts as well as glitched commands. See the [[list of commands|Extra commands]].
 
 ### Digging into ACE
 
