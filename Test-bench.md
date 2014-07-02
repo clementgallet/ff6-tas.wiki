@@ -2,10 +2,10 @@
 
 To do at the beginning of a battle. Writing the item directly in the in-battle weapon slot does not work, so let's write it in the first slot of the item list, and we have to equip it manually.
 
-$2686 = item id (see below)
-$2687 = 0x10 (weapon)
-$2689 = 0x01 (quantity)
-$268A = 0x0F (everyone can equip it)
+* `$2686` = item id (see below)
+* `$2687` = 0x10 (weapon)
+* `$2689` = 0x01 (quantity)
+* `$268A` = 0x0F (everyone can equip it)
 
 ```
 (9F) Moogle Suit
@@ -108,4 +108,4 @@ $268A = 0x0F (everyone can equip it)
 
 ### Testing glitched commands
 
-At the beginning of the battle, change the value of address $202E to change the first command of the first character. Values to test are between 0x20 and 0x7F.
+At the beginning of the battle, change the value of address `$202E` to change the first command of the first character. Values to test are between 0x20 and 0x7F.
