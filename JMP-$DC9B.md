@@ -81,3 +81,8 @@ for anim_id = 0,649 do
   
 end
 ```
+
+Animation id is coming from:
+* C1/9147 (Battle Dynamics Command 0C) with offset
+* C1/BC41 (Item animation) with offset coming from $D10000,X
+* C1/BC13 (Tools animation) with offset ...
