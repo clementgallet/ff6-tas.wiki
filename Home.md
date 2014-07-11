@@ -6,6 +6,10 @@ The sketch glitch is the major glitch used in this run. Missing a sketch with Re
 
 A useful manipulation through the entire tas will getting [[preemptives|Battle startup]], or as a general matter, being able to [[escape|Evade]] quickly. These factors are determined by the value of the frame counter at the beginning of the battle, so it can be manipulated easily by delaying the battle. Writing a script to predict this will save a lot of time.
 
+### Reminder list
+
+There are a lot of possible [[optimisations|Reminder list]] (small, mostly) that have to be kept in mind during the TAS.
+
 ### Sources
 
 * Map of the ROM data: http://www.rpglegion.com/ff6/hack/ff3info.txt
