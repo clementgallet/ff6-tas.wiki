@@ -9,4 +9,6 @@ $C2/027C 85 B8       STA $B8    [$00:00B8]   A:0001 X:0000 Y:00FE P:envmXdIzC
 $C2/5072 A5 B8       LDA $B8    [$00:00B8]   A:FF40 X:0040 Y:0000 P:envMXdIzc
 ```
 
-`$B8-$B9` is set up from `$3520,Y-$3521,Y` which comes from `$3F22-3F23` which comes from `$3A30-$3A31`
+`$B8-$B9` is set up from `$3520,Y-$3521,Y` which comes from `$3F22-3F23` which comes from `$3A30-$3A31` which comes from `$B8-$B9` for the previous spell.
+
+The structure of `$B8-$B9` is probably: Bit n of `$B8` is set if character in slot n is targeted; bit n of `$B9` is set if enemy in slot n is targeted.  
