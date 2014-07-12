@@ -116,23 +116,11 @@ Ideally, we want to jump near a jump instruction that can lead us away from bank
 
 Some commands executes enemy commands:
 
-```
-C2/1A03: B2 19     (1E) (Enemy Roulette)
-C2/1A07: 72 50     (20) ([[#$F2 Command script]])
-C2/1A09: D1 50     (21) (#$F3 Command script)
-C2/1A0B: 0B 50     (22) (Poison, Regen, and Seizure/Phantasm damage or healing)
-C2/1A0D: 57 4F     (23) (#$F7 Command script)
-C2/1A0F: 97 4F     (24) (#$F5 Command script)
-C2/1A11: CD 50     (25)
-C2/1A13: 5F 4F     (26) (Doom cast when Condemned countdown reaches 0; Safe, Shell, or
-                         Reflect* cast when character enters Near Fatal (* no items
-                         actually do this, but it's supported); or revival due to Life 3.)
-C2/1A15: DD 50     (27) (Display Scan info)
-C2/1A19: 61 51     (29) (Remove Stop, Reflect, Freeze, or Sleep when time is up)
-C2/1A1B: DE 20     (2A) (Run)
-C2/1A1D: 2D 64     (2B) (#$FA Command script)
-C2/1A21: B2 51     (2D) (Drain from being seized)
-C2/1A23: FA 1D     (2E) (#$F8 Command script)
-C2/1A25: 1A 1E     (2F) (#$F9 Command script)
-C2/1A27: 5E 1E     (30) (#$FB Command script)
-```
+20: [[#$F2 Command script]]
+21: #$F3 Command script
+23: #$F7 Command script
+24: #$F5 Command script
+2B: #$FA Command script
+2E: #$F8 Command script
+2F: #$F9 Command script
+30: #$FB Command script
