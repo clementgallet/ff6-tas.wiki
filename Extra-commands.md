@@ -118,11 +118,11 @@ Ideally, we want to jump near a jump instruction that can lead us away from bank
 
 Some commands executes enemy commands:
 
-* 20: [[#$F2 Command script]] (Formation change)
-* 21: #$F3 Command script (Display message)
-* 23: #$F7 Command script (Special Event)
-* 24: #$F5 Command script (Unhide or Kill monsters)
-* 2B: #$FA Command script (Animation)
-* 2E: #$F8 Command script (Variable Manipulation)
-* 2F: #$F9 Command script (Variable Bit Manipulation)
-* 30: #$FB Command script (Miscellaneous)
+* 20: [[F2 Command script]] (Formation change)
+* 21: F3 Command script (Display message)
+* 23: F7 Command script (Special Event)
+* 24: F5 Command script (Unhide or Kill monsters)
+* 2B: FA Command script (Animation)
+* 2E: F8 Command script (Variable Manipulation)
+* 2F: F9 Command script (Variable Bit Manipulation)
+* 30: FB Command script (Miscellaneous)
