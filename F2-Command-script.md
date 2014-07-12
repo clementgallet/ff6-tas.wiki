@@ -8,3 +8,5 @@ $C2/035F 85 B8       STA $B8    [$00:00B8]   A:0001 X:0000 Y:00FE P:envmXdIzc
 $C2/027C 85 B8       STA $B8    [$00:00B8]   A:0001 X:0000 Y:00FE P:envmXdIzC
 $C2/5072 A5 B8       LDA $B8    [$00:00B8]   A:FF40 X:0040 Y:0000 P:envMXdIzc
 ```
+
+`$B8-$B9` is set up from `$3520,Y-$3521,Y` which comes from `$3F22-3F23` which comes from `$3A30-$3A31`
