@@ -287,3 +287,30 @@ Where Found: Magitek Research Facility
 ***
 
 On peut aussi acheter à Tzen un esper et récupérer 2 espers aux enchères de Jidoor. A priori pas très intéressant.
+
+### Magic list
+
+```
+-------------------------
+Cure     Cure 2    Cure 3 
+Life     Life 2    Antdot 
+Remedy   Regen     Life 3 
+-------------------------
+Fire     Ice       Bolt 
+Poison   Drain     Fire 2 
+Ice 2    Bolt 2    Bio 
+Fire 3   Ice 3     Bolt 3 
+Break    Doom      Pearl 
+Flare    Demi      Quartr 
+X-Zone   Meteor    Ultima 
+Quake    W.Wind    Merton 
+-------------------------
+Scan     Slow      Rasp 
+Mute     Safe      Sleep 
+Muddle   Haste     Stop 
+Bserk    Float     Imp 
+Rflect   Shell     Vanish 
+Haste2   Slow2     Osmose 
+Warp     Quick     Dispel 
+-------------------------
+```
