@@ -4,22 +4,22 @@ Bloc Pre-carts :
 
 Espers disponibles dans ce bloc : Ramuh, Siren, Stray, Kirin.
 
-   Opéra (3 ou 4 rats, 3 AP par combat)
+Opéra (3 ou 4 rats, 3 AP par combat)
 
-    - nombre de personnages pouvant en bénéficier : 3
-    - personnages pouvant en bénéficier : Locke (obligatoire), Sabin, Edgar, Cyan, Gau
+- nombre de personnages pouvant en bénéficier : 3
+- personnages pouvant en bénéficier : Locke (obligatoire), Sabin, Edgar, Cyan, Gau
 
-    Le plus rapide est probablement de prendre 9 à l'opéra + 2 à la magitek, donc petit     point sur la magitek aussi.
+Le plus rapide est probablement de prendre 9 à l'opéra + 2 à la magitek, donc petit point sur la magitek aussi.
 
-   Magitek Factory (2 AP dans la route normale, i.e. 1 combat) :
+Magitek Factory (2 AP dans la route normale, i.e. 1 combat) :
 
-    - nombre de personnages pouvant en bénéficier : 4
-    - personnages pouvant en bénéficier : même équipe qu'a l'opéra+Celes.
+- nombre de personnages pouvant en bénéficier : 4
+- personnages pouvant en bénéficier : même équipe qu'a l'opéra+Celes.
 
-   Boss : No024 (4 AP)
+Boss : No024 (4 AP)
 
-    - nombre de personnages pouvant en bénéficier : 4
-    - personnages pouvant en bénéficier : même équipe qu'a l'opéra+Celes.
+- nombre de personnages pouvant en bénéficier : 4
+- personnages pouvant en bénéficier : même équipe qu'a l'opéra+Celes.
 
 ***
 
@@ -27,117 +27,117 @@ Bloc fuite de la Magitek Factory :
 
 Espers disponibles dans ce bloc : Ramuh, Siren, Stray, Kirin, Bismark, Carbunkle, Maduin, Phantom, Shoat, Unicorn, Ifrit, Shiva.
 
-    Carts (9 AP avec manipulation Sabin-Locke-Edgar, Sabin en leader) 
+Carts (9 AP avec manipulation Sabin-Locke-Edgar, Sabin en leader) 
 
-    - nombre de personnages pouvant en bénéficier : 3
-    - personnages pouvant en bénéficier : même équipe qu'à l'opéra.
+- nombre de personnages pouvant en bénéficier : 3
+- personnages pouvant en bénéficier : même équipe qu'à l'opéra.
 
-    Boss : No128 (5 AP)
+Boss : No128 (5 AP)
 
-    - nombre de personnages pouvant en bénéficier : 3
-    - personnages pouvant en bénéficier : même équipe qu'à l'opéra.
+- nombre de personnages pouvant en bénéficier : 3
+- personnages pouvant en bénéficier : même équipe qu'à l'opéra.
 
-    Boss : Cranes (4 AP)
+Boss : Cranes (4 AP)
 
-    - nombre de personnages pouvant en bénéficier : 4
-    - personnages pouvant en bénéficier : équipe de l'opéra + Setzer.
+- nombre de personnages pouvant en bénéficier : 4
+- personnages pouvant en bénéficier : équipe de l'opéra + Setzer.
 
 ***
 
 Bloc farming situationnel / Esper Cave :
 
-   Esper Cave (combats 2 AP si 3 ennemis ou 1 ennemi, 1 AP si 2 ennemis)
+Esper Cave (combats 2 AP si 3 ennemis ou 1 ennemi, 1 AP si 2 ennemis)
 
-   - nombre de personnages pouvant en bénéficier : jusque 4
-   - personnages pouvant en bénéficier : Terra, Locke, Cyan, edgar, Sabin, Setzer, Gau.
+- nombre de personnages pouvant en bénéficier : jusque 4
+- personnages pouvant en bénéficier : Terra, Locke, Cyan, edgar, Sabin, Setzer, Gau.
 
-   Banquet (3 AP)
+Banquet (3 AP)
 
-   - nombre de personnages pouvant en bénéficier : jusque 4
-   - personnages pouvant en bénéficier : Terra, Locke, Cyan, edgar, Sabin, Setzer, Gau.
+- nombre de personnages pouvant en bénéficier : jusque 4
+- personnages pouvant en bénéficier : Terra, Locke, Cyan, edgar, Sabin, Setzer, Gau.
 
 ***
 
 Bloc Thamassa :
 
-   Fire house (1 AP pour 3 bombes, 2 pour 6, kill en 1 Aqua rake)
+Fire house (1 AP pour 3 bombes, 2 pour 6, kill en 1 Aqua rake)
 
-   - nombre de personnages pouvant en bénéficier : 3
-   - personnages pouvant en bénéficier : Terra, Locke, Strago.
+- nombre de personnages pouvant en bénéficier : 3
+- personnages pouvant en bénéficier : Terra, Locke, Strago.
 
-   Fire Eater (4 AP)
+Fire Eater (4 AP)
 
-   - nombre de personnages pouvant en bénéficier : 3
-   - personnages pouvant en bénéficier : Terra, Locke, Strago.
+- nombre de personnages pouvant en bénéficier : 3
+- personnages pouvant en bénéficier : Terra, Locke, Strago.
 
 ***
 
 Bloc Floating Continent :
 
-   IAF (12 AP)
+IAF (12 AP)
 
-   - nombre de personnages pouvant en bénéficier : 3
-   - personnages pouvant en bénéficier : Terra, Locke, Cyan, edgar, Sabin,    Celes, Stragon, Relm, Setzer, Gau.
+- nombre de personnages pouvant en bénéficier : 3
+- personnages pouvant en bénéficier : Terra, Locke, Cyan, edgar, Sabin,Celes, Stragon, Relm, Setzer, Gau.
 
-   Air Force (3 AP)
+Air Force (3 AP)
 
-   - nombre de personnages pouvant en bénéficier : 3
-   - personnages pouvant en bénéficier : Terra, Locke, Cyan, edgar, Sabin,
-   Celes, Stragon, Relm, Setzer, Gau.
+- nombre de personnages pouvant en bénéficier : 3
+- personnages pouvant en bénéficier : Terra, Locke, Cyan, edgar, Sabin,
+Celes, Stragon, Relm, Setzer, Gau.
 
-   Atma Weapon (10 AP)
+Atma Weapon (10 AP)
 
-   - nombre de personnages pouvant en bénéficier : jusque 4
-   - personnages pouvant en bénéficier : équipe emmenée sur le floating + Celes si
-   elle n'en fait pas parti.
+- nombre de personnages pouvant en bénéficier : jusque 4
+- personnages pouvant en bénéficier : équipe emmenée sur le floating + Celes si
+elle n'en fait pas parti.
 
 ***
 
 Bloc Fuite du Floating Continent :
 
-   Farfadets (3 AP par combat AP)
+Farfadets (3 AP par combat AP)
 
-   - nombre de personnages pouvant en bénéficier : au plus 4
-   - personnages pouvant en bénéficier : même équipe que contre Atma Weapon.
+- nombre de personnages pouvant en bénéficier : au plus 4
+- personnages pouvant en bénéficier : même équipe que contre Atma Weapon.
 
-   Nerappa (3 AP)
+Nerappa (3 AP)
 
-   - nombre de personnages pouvant en bénéficier : au plus 4
-   - personnages pouvant en bénéficier : même équipe que contre Atma Weapon.
+- nombre de personnages pouvant en bénéficier : au plus 4
+- personnages pouvant en bénéficier : même équipe que contre Atma Weapon.
 
 ***
 
 Bloc WoR :
 
-   Tentacules (5 AP)
+Tentacules (5 AP)
 
-   - nombre de personnages pouvant en bénéficier : au plus 2
-   - personnages pouvant en bénéficier : Celes, éventuellement Sabin.
+- nombre de personnages pouvant en bénéficier : au plus 2
+- personnages pouvant en bénéficier : Celes, éventuellement Sabin.
 
-   Dullahan (5 AP)
+Dullahan (5 AP)
 
-   - nombre de personnages pouvant en bénéficier : au plus 4
-   - personnages pouvant en bénéficier : Celes, Edgar, Setzer, éventuellement Sabin.
+- nombre de personnages pouvant en bénéficier : au plus 4
+- personnages pouvant en bénéficier : Celes, Edgar, Setzer, éventuellement Sabin.
 
 ***
 
 Bloc Kefka's Tower :
 
-   Inferno (8 AP)
+Inferno (8 AP)
 
-   - nombre de personnages pouvant en bénéficier : au plus 4, équipe 3
-   - personnages pouvant en bénéficier : dépend de qui on prend.
+- nombre de personnages pouvant en bénéficier : au plus 4, équipe 3
+- personnages pouvant en bénéficier : dépend de qui on prend.
 
-   Route centrale : Guardian (7 AP)
+Route centrale : Guardian (7 AP)
 
-   - nombre de personnages pouvant en bénéficier : au plus 4, voie centrale
-   - personnages pouvant en bénéficier : dépend de qui on prend.
+- nombre de personnages pouvant en bénéficier : au plus 4, voie centrale
+- personnages pouvant en bénéficier : dépend de qui on prend.
 
 
-   Trois statues Goddess, Poltergeist et Doom (10 AP chacun)
+Trois statues Goddess, Poltergeist et Doom (10 AP chacun)
 
-   - nombre de personnages pouvant en bénéficier : au plus 4 apr statue
-   - personnages pouvant en bénéficier : dépend de qui on prend.
+- nombre de personnages pouvant en bénéficier : au plus 4 apr statue
+- personnages pouvant en bénéficier : dépend de qui on prend.
 
 
 ***
