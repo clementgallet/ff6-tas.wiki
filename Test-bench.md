@@ -1,6 +1,6 @@
 ### Testing glitched weapons
 
-To do at the beginning of a battle. Writing the item directly in the in-battle weapon slot does not work, so let's write it in the first slot of the item list, and we have to equip it manually.
+To do at the beginning of a battle. Writing the item directly in the in-battle weapon slot does not work, so let's write it in the first slot of the item list, and we have to equip it manually. Don't forget to equip a shield on the other weapon slot, otherwise the character will attack using the other slot.
 
 * `$2686` = item id (see below)
 * `$2687` = 0x10 (weapon)
