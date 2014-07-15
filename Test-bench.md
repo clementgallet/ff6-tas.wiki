@@ -5,7 +5,7 @@ To do at the beginning of a battle. Writing the item directly in the in-battle w
 * `$2686` = item id (see below)
 * `$2687` = 0x10 (weapon)
 * `$2689` = 0x01 (quantity)
-* `$268A` = 0x0F (everyone can equip it)
+* `$268A` = 0x00 (everyone can equip it)
 
 ```
 (9F) Moogle Suit
