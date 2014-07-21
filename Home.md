@@ -1,6 +1,6 @@
 ### Route
 
-The [[route]] is described and compared with previous tases and speedruns.
+The [[Route]] is described and compared with previous tases and speedruns.
 
 ### Sketch Glitch
 
