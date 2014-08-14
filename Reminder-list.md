@@ -5,6 +5,7 @@ Small optimisations:
 * Length of Desperation Attacks (from end of display message to beginning of damages):
   * Terra (Riot Blade): 128 frames
   * Locke (Mirager): 127 frames
+  * Edgar (RoyalShock): 105 frames
 
 Medium optimisations:
 * Save+Quit may save some time to reset and hopefully save random battles.
