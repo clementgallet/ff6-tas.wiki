@@ -283,9 +283,8 @@ $623B $623C $623D $623E $623F $6240 $6241 $6242    (id) Weapon
 
 Here is where you will jump depending on the value of $6240:
 
-```
 $6240 % 128   Jump function
-05            Function C1/02A9
+05            [[Function C1/02A9]]
 07            Function C1/8D7A
 09            Function C1/A260
 0F            Function C1/8D02
@@ -333,4 +332,3 @@ $6240 % 128   Jump function
 7D            Function C1/7ADE
 7E            Function C1/DF8D
 7F            Function C1/607A
-```
