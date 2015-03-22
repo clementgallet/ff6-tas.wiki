@@ -1,5 +1,6 @@
 * First instruction pushes the accumulateur to the stack pointer! (opcode TCS).
 * Accumulator is 0x000e, so the game will eventually jump at the address inside $0e-$0f.
+* Address $0e-$0f seems to be a battle counter!!!
 
 ```
 $C1/8D7A 1B          TCS                     A:0068 X:0059 Y:0068 P:envMxdIzC
