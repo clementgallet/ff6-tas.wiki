@@ -12,11 +12,8 @@ $C1/02A9 20 B2 02    JSR $02B2
 $C1/02AC E6 10       INC $10
 $C1/02AE 4C 9F 02    JMP $029F
 $C1/02B1 60          RTS
-```
 
-Function C1/02B2
 
-```
 $C1/02B2 7B          TDC                     
 $C1/02B3 AA          TAX                     
 $C1/02B4 BD 01 40    LDA $4001,x
