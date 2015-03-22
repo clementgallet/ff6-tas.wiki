@@ -280,3 +280,57 @@ $623B $623C $623D $623E $623F $6240 $6241 $6242    (id) Weapon
   FF    13    0D    BC    A2    7B    4E    B2     (FD) Warp Stone
   FE    FE    A7    01    FD    00    F6    01     (FE) Dried Meat
 ```
+
+Here is where you will jump depending on the value of $6240:
+
+```
+$6240 % 128   Jump function
+05            Function C1/02A9
+07            Function C1/8D7A
+09            Function C1/A260
+0F            Function C1/8D02
+10            Function C1/7ADE
+1F            Function C1/6A08
+20            Function C1/02C9
+21            Function C1/0990
+25            Function C1/8013
+26            Function C1/BD09
+29            Function C1/0290
+2C            Function C1/496F
+31            Function C1/64BE
+33            Function C1/BD64
+38            Function C1/4EBD
+3D            Function C1/749E
+3E            Function C1/AE9D
+3F            Function C1/9D74
+40            Function C1/74BE
+42            Function C1/D8D0
+44            Function C1/BD7A
+45            Function C1/6A05
+47            Function C1/159D
+4B            Function C1/05A9
+4E            Function C1/7ADF
+4F            Function C1/2060
+50            Function C1/BC37
+53            Function C1/AA0A
+57            Function C1/DAAA
+58            Function C1/08A0
+5D            Function C1/64CE
+5F            Function C1/9D69
+61            Function C1/1E9D
+67            Function C1/9EBD
+68            Function C1/9D74
+6B            Function C1/E874
+6F            Function C1/FA20
+70            Function C1/05BD
+73            Function C1/6A15
+74            Function C1/1A1A
+76            Function C1/A26A
+77            Function C1/0202
+7A            Function C1/EA20
+7B            Function C1/A9C1
+7C            Function C1/8D05
+7D            Function C1/7ADE
+7E            Function C1/DF8D
+7F            Function C1/607A
+```
