@@ -12,6 +12,10 @@ Triggering the sketch glitch can kill ennemies, making them untargetable, which 
 
 A useful manipulation through the entire tas will getting [[preemptives|Battle startup]], or as a general matter, being able to [[escape|Evade]] quickly. These factors are determined by the value of the frame counter at the beginning of the battle, so it can be manipulated easily by delaying the battle. Writing a script to predict this will save a lot of time.
 
+### Equip-anything glitch (JP)
+
+Let's see if we can do something from [[JP Glitch attacks|attacking with objects]].
+
 ### Reminder list
 
 There are a lot of possible [[optimisations|Reminder list]] (small, mostly) that have to be kept in mind during the TAS.
