@@ -290,7 +290,7 @@ $6240 % 128 -> Jump function
 * 0F -> [[Function C1/8D02]]
 * 10 -> [[Function C1/7ADE]]
 * 1F -> [[Function C1/6A08]]
-* 20 -> Function C1/02C9
+* 20 -> [[Function C1/02C9]]
 * 21 -> Function C1/0990
 * 25 -> Function C1/8013
 * 26 -> Function C1/BD09
