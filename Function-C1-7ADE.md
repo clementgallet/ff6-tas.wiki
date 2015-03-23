@@ -1,4 +1,5 @@
-I don't know anything about this, except that it is using the cursor position ($88DF)
+- I don't know anything about this, except that it is using the cursor position ($88DF)
+- Does not seem to mess up the stack
 
 ```
 $C1/7ADE 1F BD DF 88 ORA $88DFBD,x
