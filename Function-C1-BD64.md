@@ -12,7 +12,7 @@ $C1/BD70 5D 4E 61    EOR $614E,x[$00:6152]
 $C1/BD73 29 01       AND #$01                
 $C1/BD75 D0 05       BNE $05    [$BD7C]      
 $C1/BD77 A2 0C 00    LDX #$000C              
---- Entry point for C1/BD7A
+--- Entry point for C1/BD7A ---
 $C1/BD7A 80 03       BRA $03    [$BD7F]      
 $C1/BD7C A2 00 00    LDX #$0000              
 $C1/BD7F DA          PHX                     
