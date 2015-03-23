@@ -304,7 +304,7 @@ $6240 % 128 -> Jump function
 * 3F -> [[Function C1/9D74]]
 * 40 -> [[Function C1/74BE]]
 * 42 -> [[Function C1/D8D0]]
-* 44 -> [[Function C1/BD7A]]
+* 44 -> [[Function C1/BD7A|Function C1 BD64]]
 * 45 -> [[Function C1/6A05]]
 * 47 -> [[Function C1/159D]]
 * 4B -> [[Function C1/05A9]]
