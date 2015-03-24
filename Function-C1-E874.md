@@ -1,0 +1,66 @@
+- Animation code
+
+```
+C1/E874: BD DB 74     LDA $74DB,X
+C1/E877: 18           CLC 
+C1/E878: 69 40        ADC #$40
+C1/E87A: 20 67 6C     JSR $6C67
+C1/E87D: AE F8 7A     LDX $7AF8
+C1/E880: C2 20        REP #$20
+C1/E882: BD C5 61     LDA $61C5,X
+C1/E885: 18           CLC 
+C1/E886: 65 28        ADC $28
+C1/E888: 9D C5 61     STA $61C5,X
+C1/E88B: 18           CLC 
+C1/E88C: 7D B7 61     ADC $61B7,X
+C1/E88F: 18           CLC 
+C1/E890: 7D D4 61     ADC $61D4,X
+C1/E893: 29 FF 01     AND #$01FF
+C1/E896: AA           TAX 
+C1/E897: 7B           TDC 
+C1/E898: E2 20        SEP #$20
+C1/E89A: E0 10 00     CPX #$0010
+C1/E89D: 90 05        BCC $E8A4
+C1/E89F: E0 F0 00     CPX #$00F0
+C1/E8A2: 90 05        BCC $E8A9
+C1/E8A4: A9 FF        LDA #$FF
+C1/E8A6: 8D AF 60     STA $60AF
+C1/E8A9: AE F6 7A     LDX $7AF6
+C1/E8AC: A7 5B        LDA [$5B]
+C1/E8AE: A8           TAY 
+C1/E8AF: 84 24        STY $24
+C1/E8B1: BD DB 74     LDA $74DB,X
+C1/E8B4: 20 67 6C     JSR $6C67
+C1/E8B7: AE F8 7A     LDX $7AF8
+C1/E8BA: C2 20        REP #$20
+C1/E8BC: BD C7 61     LDA $61C7,X
+C1/E8BF: 18           CLC 
+C1/E8C0: 65 28        ADC $28
+C1/E8C2: 9D C7 61     STA $61C7,X
+C1/E8C5: 18           CLC 
+C1/E8C6: 7D B9 61     ADC $61B9,X
+C1/E8C9: 29 FF 01     AND #$01FF
+C1/E8CC: 85 28        STA $28
+C1/E8CE: AA           TAX 
+C1/E8CF: 7B           TDC 
+C1/E8D0: E2 20        SEP #$20
+C1/E8D2: E0 10 00     CPX #$0010
+C1/E8D5: 90 05        BCC $E8DC
+C1/E8D7: E0 F0 00     CPX #$00F0
+C1/E8DA: 90 05        BCC $E8E1
+C1/E8DC: A9 FF        LDA #$FF
+C1/E8DE: 8D AF 60     STA $60AF
+C1/E8E1: C2 20        REP #$20
+C1/E8E3: A0 01 00     LDY #$0001
+C1/E8E6: B7 5B        LDA [$5B],Y
+C1/E8E8: 29 FF 00     AND #$00FF
+C1/E8EB: 85 22        STA $22
+C1/E8ED: A5 5B        LDA $5B
+C1/E8EF: 38           SEC 
+C1/E8F0: E5 22        SBC $22
+C1/E8F2: 85 5B        STA $5B
+C1/E8F4: 7B           TDC 
+C1/E8F5: E2 20        SEP #$20
+C1/E8F7: AE F6 7A     LDX $7AF6
+C1/E8FA: 60           RTS 
+```
