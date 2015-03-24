@@ -1,5 +1,5 @@
 - I don't really understand what is PER
-- The following is like [Function C1 9D74]
+- The following is like [[Function C1 9D74]]
 
 ```
 $C1/9D69 EC 99 3B    CPX $3B99  [$00:3B99]   A:0010 X:0004 Y:0000 P:eNVMxdIzc
