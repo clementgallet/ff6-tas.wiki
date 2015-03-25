@@ -57,7 +57,9 @@ List of destination addresses from JML instructions in C1 bank:
 
 ### SRAM jumps
 
+We can jump to $106F in SRAM from $C1/CEC7, $C1/DC11, $C1/F791 or $C1/F80F.
 $606F is stored from $166F of first save slot
+
 ```
 $166F        Shadow's Sprite set (03)
 $1670        Shadow's Level adjustment factor (03)
