@@ -52,3 +52,25 @@ List of destination addresses from JML instructions in C1 bank:
 * F6:73F6 (ROM)
 * F6:D002 (ROM)
 * F7:D000 (ROM)
+
+--- 
+
+### SRAM jumps
+
+$606F is stored from $166F of first save slot
+```
+$166F        Shadow's Sprite set
+$1670        Shadow's Level adjustment factor
+$1671-$1676  Shadow's Name
+```
+
+* 6B24 is stored from $1724 of second save slot
+```
+$1724        Strago's Helmet
+$1725        Strago's Armor
+$1726        Strago's Relic 1
+$1727        Strago's Relic 2
+$1728        Relm's Sprite set
+$1729        Relm's Level adjustment factor
+$172A-$172F  Relm's Name
+```
