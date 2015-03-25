@@ -1,4 +1,4 @@
-### JML (5C) opcode
+## JML (5C) opcode
 
 List of destination addresses from JML instructions in C1 bank:
 * 00:5E00 (Open Bus)
@@ -59,10 +59,12 @@ List of destination addresses from JML instructions in C1 bank:
 
 $606F is stored from $166F of first save slot
 ```
-$166F        Shadow's Sprite set
-$1670        Shadow's Level adjustment factor
+$166F        Shadow's Sprite set (03)
+$1670        Shadow's Level adjustment factor (03)
 $1671-$1676  Shadow's Name
 ```
+
+First instruction is ORA $03,S, unharmed.
 
 * 6B24 is stored from $1724 of second save slot
 ```
