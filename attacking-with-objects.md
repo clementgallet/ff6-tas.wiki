@@ -8,6 +8,8 @@ $C1/C21D AA          TAX
 $C1/C21E 7C 21 C2    JMP ($C221,x)
 ```
 
+---
+
 Address $6240 comes from this table:
 
 ```
@@ -281,6 +283,8 @@ $623B $623C $623D $623E $623F $6240 $6241 $6242    (id) Weapon
   FE    FE    A7    01    FD    00    F6    01     (FE) Dried Meat
 ```
 
+---
+
 Here is where you will jump depending on the value of $6240:
 
 $6240 % 128 -> Jump function
@@ -332,3 +336,7 @@ $6240 % 128 -> Jump function
 * 7D -> [[Function C1/7ADE]]
 * 7E -> [[Function C1/DF8D]]
 * 7F -> [[Function C1/607A]]
+
+---
+
+[[Long jumps from C1 bank]]
