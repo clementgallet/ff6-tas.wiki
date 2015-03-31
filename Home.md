@@ -24,12 +24,6 @@ A9 62 13    LDA #$1362   Well, only if we are in 16-bit accumulator mode
 8D E5 12    STA $12E5    Address $12E7 should commonly be #$CA, so no need to write it 
 ```
 
-Because of conditions on renaming characters, here is an alternative (for proof of concept only):
-```
-AD 20 3C    LDA $3C20    max HP of char 3 in battle
-92 22 3C    STA ($3C20)  max HP of char 4 in battle
-```
-
 ### Reminder list
 
 There are a lot of possible [[optimisations|Reminder list]] (small, mostly) that have to be kept in mind during the TAS.
