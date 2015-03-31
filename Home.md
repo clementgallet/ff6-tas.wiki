@@ -16,6 +16,14 @@ A useful manipulation through the entire tas will getting [[preemptives|Battle s
 
 Let's see if we can do something from [[JP Glitch attacks|attacking with objects]].
 
+### Triggering the ending
+
+A fast way to trigger the ending is to modify the event pointer, a 24-bit address that stores where in the list of events ($CA0000-$CCE5FF) we are. This event pointer is stored at $E5-$E7. During a fight, the game makes a backup to $12E5-$12E7 and restores at the end of the fight, so the modification should be placed there. The list of events that triggers the ending starts at $CA1362. So this should trigger the ending if executed during a fight:
+```
+A9 62 13    LDA #$1362   Well, only if we are in 16-bit accumulator mode
+8D E5 12    STA $12E5   Address $12E7 should commonly be #$CA, so no need to write it 
+```
+
 ### Reminder list
 
 There are a lot of possible [[optimisations|Reminder list]] (small, mostly) that have to be kept in mind during the TAS.
