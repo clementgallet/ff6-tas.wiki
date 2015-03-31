@@ -78,3 +78,11 @@ $1728        Relm's Sprite set
 $1729        Relm's Level adjustment factor
 $172A-$172F  Relm's Name
 ```
+
+---
+
+Values available for renaming characters (JP):
+* 20 - 5C
+* 60 - CC
+* CE - D1
+* D3
