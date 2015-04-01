@@ -92,12 +92,16 @@ Values available for renaming characters (JP):
 With these values, we can trigger the ending using the following code:
 
 ```
-C2 20      REP #$20
-A9 C4 26   LDA #$25CA
-4A         LSR A
-85 A2      STA $A2
-A9 C4 26   LDA #$26C4
-4A         LSR A
-92 A2      STA ($A2)
-We need to fix the stack and return to normal code then
+C2 20         REP #$20       16-bit accumulator
+A9 C4 26      LDA #$25CA
+4A            LSR A          A is #$12E5
+85 A2         STA $A2
+A9 C4 26      LDA #$26C4
+4A            LSR A          A is #$1362
+92 A2         STA ($A2)      Store to $12E5
+A9 C2 2B      LDA #$2BC2
+4A            LSR A          A is #$15E1
+5C 7A 8D C1   JML $C18D7A    Will call TCS then RTS.
+                             We still have 16-bit accumulator, I hope it won't break things
+                             We could switch to using 16-bit X register if it does
 ```
