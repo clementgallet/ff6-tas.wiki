@@ -68,7 +68,8 @@ $1671-$1676  Shadow's Name
 
 First instruction is ORA $03,S, unharmed.
 
-* 6B24 is stored from $1724 of second save slot
+We can jump from $C1/2459
+6B24 is stored from $1724 of second save slot
 ```
 $1724        Strago's Helmet
 $1725        Strago's Armor
