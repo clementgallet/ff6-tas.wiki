@@ -1,3 +1,12 @@
+## Destination addresses
+
+Possible addresses seems to be:
+* AExx
+* E3xx
+* E6xx
+* E9xx
+* ECxx
+
 ## JML (5C) opcode
 
 List of destination addresses from JML instructions in C1 bank:
