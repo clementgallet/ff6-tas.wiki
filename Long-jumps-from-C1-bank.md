@@ -148,3 +148,22 @@ AE/60E1: 5C 7A 8D C1  JML $C18D7A  Will call TCS then RTS.
                                    We still have 16-bit accumulator, I hope it won't break things
                                    We could switch to using 16-bit X register if it does
 ```
+
+## JSL (22) opcode
+
+From E3xx:
+* C1/E354 -> JSL $0001A0 (WRAM, crap)
+* C1/E364 -> JSL $1AFF49 (ROM)
+* C1/E369 -> JSL $6124AD (ROM)
+* C1/E36F -> JSL $61248D (ROM)
+
+From E6xx:
+* C1/E608 -> JSL $7B0110 (ROM)
+* C1/E64E -> JSL $74929D (ROM)
+* C1/E661 -> JSL $74A09D (ROM)
+
+From E9xx
+* C1/E916 -> JSL $9928A5 (OpenBus)
+* C1/E9C7 -> JSL $74A9BD (ROM)
+* C1/E9CD -> JSL $74A99D (ROM)
+
