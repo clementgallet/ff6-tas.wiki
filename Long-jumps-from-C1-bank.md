@@ -136,7 +136,8 @@ AE/6028: 85 A2        STA $A2
 AE/602A: 80 20        BRA $604C
 Cyan's Name
 AE/604C: A9 C4 26     LDA #$26C4
-AE/604F: 80 45        BRA $6096
+AE/604F: 48           PHA
+AE/604F: 80 44        BRA $6096
 Edgar's Name
 AE/6096: 4A           LSR A        A is #$1362
 AE/6097: 92 A2        STA ($A2)    Store to $12E5
@@ -146,9 +147,8 @@ AE/60BB: A9 C2 2B     LDA #$2BC2
 AE/60BE: 80 20        BRA $60E0
 Celes's Name
 AE/60E0: 4A           LSR A        A is #$15E1
+AE/60E0: 28           PLP          Restore 8-bit accumulator
 AE/60E1: 5C 7A 8D C1  JML $C18D7A  Will call TCS then RTS.
-                                   We still have 16-bit accumulator, I hope it won't break things
-                                   We could switch to using 16-bit X register if it does
 ```
 
 ## JSL (22) opcode
