@@ -86,3 +86,18 @@ Values available for renaming characters (JP):
 * 60 - CC
 * CE - D1
 * D3
+
+--- 
+
+With these values, we can trigger the ending using the following code:
+
+```
+C2 20      REP #$20
+A9 C4 26   LDA #$25CA
+4A         LSR A
+85 A2      STA $A2
+A9 C4 26   LDA #$26C4
+4A         LSR A
+92 A2      STA ($A2)
+We need to fix the stack and return to normal code then
+```
