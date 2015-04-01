@@ -6,6 +6,7 @@ Possible addresses seems to be:
 * E6xx
 * E9xx
 * ECxx
+* EExx
 
 ## JML (5C) opcode
 
