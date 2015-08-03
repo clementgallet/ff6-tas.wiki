@@ -60,6 +60,8 @@ $1E80-$1F5F: Event bits
 $1F60: Map XY position (2 bytes)
 $1F62: Airship’s XY position (2 bytes)
 $1F64: Map zone
+$1F69: Map zone during 'Loads map' events (2 bytes)
+$1F6B: Map XY position during 'Loads map' events (2 bytes)
 $1F6D: RndCounter Acts just like $72.
 $1F80: Song? (Needs verification)
 $1FA1: RNG index for random battles
@@ -68,6 +70,7 @@ $1FA3: RNG offset for random battle formation
 $1FA4: RNG offset for random battles
 $1FA5: Veldt encounter pack
 $1FC2-$1FD1: Event words
+$1FD2: Flag for event 6C (Set parent map)
 $1FF9 : Which monster is it
 $1FFE: SRAM Checksum (2 bytes)
 ```
