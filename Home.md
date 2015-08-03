@@ -28,6 +28,10 @@ A9 62 13    LDA #$1362   Well, only if we are in 16-bit accumulator mode
 
 There are a lot of possible [[optimisations|Reminder list]] (small, mostly) that have to be kept in mind during the TAS.
 
+### SRAM
+
+List of [[SRAM]] addresses with some adds by me.
+
 ### Sources
 
 * Map of the ROM data: http://www.rpglegion.com/ff6/hack/ff3info.txt
