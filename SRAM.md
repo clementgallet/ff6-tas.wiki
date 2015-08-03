@@ -1,72 +1,73 @@
-* 600-FFF : Data that is stored to Save-RAM
-* 600-84F : Character data (592 bytes, 37 bytes each character)
-* 600: Outside battle character Sprite set
-* 601: Outside battle character Level adjustment factor (among other things)
-* 602: Outside battle character Name (6 bytes)
-* 608: Outside battle character unmodified Level
-* 609: Outside battle character unmodified Current HP (2 bytes)
-* 60B: Outside battle character unmodified Max HP (2 bytes)
-* 60D: Outside battle character unmodified Current MP (2 bytes)
-* 60F: Outside battle character unmodified Max MP (2 bytes)
-* 611: Outside battle character XP (3 bytes)
-* 614: Outside battle character Statuses (2 bytes)
-* 616: Outside battle character Commands (4 bytes)
-* 61A: Outside battle character Vigor
-* 61B: Outside battle character Speed
-* 61C: Outside battle character Stamina
-* 61D: Outside battle character Magic Power
-* 61E: Outside battle character Esper equipped
-* 61F: Outside battle character Right hand
-* 620: Outside battle character Left hand
-* 621: Outside battle character Helmet
-* 622: Outside battle character Armor
-* 623: Outside battle character Relic 1
-* 624: Outside battle character Relic 2
-* (note that the above structure repeats for each character)
-* 850-85F: Setup of current parties (16 bytes)
-* 860-862: Gold (3 bytes)
-* 863-865: Game Time (3 bytes)
-* 866-868: Steps (3 Bytes)
-* 869-968: Items possessed (256 bytes)
-* 969-A68: Item quantities (256 bytes)
-* A69-A6C: Espers possessed (4 bytes)
-* A6D: Active party
-* A6E-CF5: Percentage learned of spells by characters (54 spells X 12 characters = 648 bytes) (#$FF = known)
-* CF6: Time Morph will last
-* CF7: Known sword techs??
-* CF8-D27: Sword tech names (48 bytes) (Seems to be a holdover from FF6j, I dunno)
-* D28: BlitzList Sabin's blitzes. Each bit is a blitz; 1 is acquired, 0 isn't.
-* D29-D2B: Known lores (3 bytes, 1 bit per lore)
-* D2C-D4B: Known rages (32 bytes, 1 bit per rage)
-* D4C: Known dances (1 bit for each dance)
-* D4D: (Bit 7 = 1: Short command set, 6-4: Battle speed, 3 = 1: Wait battle mode, 2-0: Message speed)
-* D4E: (Bit 7 = 1: Reequip empty, 6 = 1: Cursor memory, 5 = 1: Sound mono, 4 = 1: Gauge off, 3-0: Wallpaper)
-* D4F-D53 : Not sure...
-* D54: Config (Magic order, among other things)
-* D55-D56: Font color
-* D57-DC6: Colors for each wallpaper component (7 components X 8 wallpapers X 2 bytes each = 112 bytes)
-* DC7: Number of saves (likely to be two bytes)
-* DC9-DDC: List of 20 permanently-stored battle variables
-* DD0: Bit 0 = Fanatics’ Tower
-* DD1: Bit 2 = Morph Available
-* DD3-DD4: Doom Gaze’s HP
-* DD5: Battles fought with the cursed shield
-* DDD-E1C: Monster formations beaten (to fight on veldt) (64 bytes)
-* E1D-1E3F: (35 bytes which appear to be unused, at least in my save files)
-* E40-E6F: Treasure chests opened (Only the first 33 bytes are known to be used)
-* E70-E7F: Unused (at least all my save files have this filled with 55h, indicating that it is never disturbed [and I have a lot a save files])
-* E80-F5F: Event bits
-* F60: Map XY position (2 bytes)
-* F62: Airship’s XY position (2 bytes)
-* F64: Map zone
-* F6D: RndCounter Acts just like 2.
-* F6E: Danger counter for random battles
-* F80: Song? (Needs verification)
-* FA1: RNG index for random battles
-* FA2: RNG index for random battle formation
-* FA3: RNG offset for random battle formation
-* FA4: RNG offset for random battles
-* FA5: Veldt encounter pack
-* FC2-FD1: Event words
-* FF9 : Which monster is it
-* FFE: SRAM Checksum (2 bytes)
+```
+$1600-$1FFF : Data that is stored to Save-RAM
+$1600-$184F : Character data (592 bytes, 37 bytes each character)
+$1600: Outside battle character Sprite set
+$1601: Outside battle character Level adjustment factor (among other things)
+$1602: Outside battle character Name (6 bytes)
+$1608: Outside battle character unmodified Level
+$1609: Outside battle character unmodified Current HP (2 bytes)
+$160B: Outside battle character unmodified Max HP (2 bytes)
+$160D: Outside battle character unmodified Current MP (2 bytes)
+$160F: Outside battle character unmodified Max MP (2 bytes)
+$1611: Outside battle character XP (3 bytes)
+$1614: Outside battle character Statuses (2 bytes)
+$1616: Outside battle character Commands (4 bytes)
+$161A: Outside battle character Vigor
+$161B: Outside battle character Speed
+$161C: Outside battle character Stamina
+$161D: Outside battle character Magic Power
+$161E: Outside battle character Esper equipped
+$161F: Outside battle character Right hand
+$1620: Outside battle character Left hand
+$1621: Outside battle character Helmet
+$1622: Outside battle character Armor
+$1623: Outside battle character Relic 1
+$1624: Outside battle character Relic 2
+(note that the above structure repeats for each character)
+$1850-$185F: Setup of current parties (16 bytes)
+$1860-$1862: Gold (3 bytes)
+$1863-$1865: Game Time (3 bytes)
+$1866-$1868: Steps (3 Bytes)
+$1869-$1968: Items possessed (256 bytes)
+$1969-$1A68: Item quantities (256 bytes)
+$1A69-$1A6C: Espers possessed (4 bytes)
+$1A6D: Active party
+$1A6E-$1CF5: Percentage learned of spells by characters (54 spells X 12 characters = 648 bytes) (#$FF = known)
+$1CF6: Time Morph will last
+$1CF7: Known sword techs??
+$1CF8-$1D27: Sword tech names (48 bytes) (Seems to be a holdover from FF6j, I dunno)
+$1D28: BlitzList Sabin's blitzes. Each bit is a blitz; 1 is acquired, 0 isn't.
+$1D29-$1D2B: Known lores (3 bytes, 1 bit per lore)
+$1D2C-$1D4B: Known rages (32 bytes, 1 bit per rage)
+$1D4C: Known dances (1 bit for each dance)
+$1D4D: (Bit 7 = 1: Short command set, 6-4: Battle speed, 3 = 1: Wait battle mode, 2-0: Message speed)
+$1D4E: (Bit 7 = 1: Reequip empty, 6 = 1: Cursor memory, 5 = 1: Sound mono, 4 = 1: Gauge off, 3-0: Wallpaper)
+$1D4F-$1D53 : Not sure...
+$1D54: Config (Magic order, among other things)
+$1D55-$1D56: Font color
+$1D57-$1DC6: Colors for each wallpaper component (7 components X 8 wallpapers X 2 bytes each = 112 bytes)
+$1DC7: Number of saves (likely to be two bytes)
+$1DC9-$1DDC: List of 20 permanently-stored battle variables
+$1DD0: Bit 0 = Fanatics’ Tower
+$1DD1: Bit 2 = Morph Available
+$1DD3-$1DD4: Doom Gaze’s HP
+$1DD5: Battles fought with the cursed shield
+$1DDD-$1E1C: Monster formations beaten (to fight on veldt) (64 bytes)
+$1E1D-1E3F: (35 bytes which appear to be unused, at least in my save files)
+$1E40-$1E6F: Treasure chests opened (Only the first 33 bytes are known to be used)
+$1E70-$1E7F: Unused (at least all my save files have this filled with 55h, indicating that it is never disturbed [and I have a lot a save files])
+$1E80-$1F5F: Event bits
+$1F60: Map XY position (2 bytes)
+$1F62: Airship’s XY position (2 bytes)
+$1F64: Map zone
+$1F6D: RndCounter Acts just like $72.
+$1F80: Song? (Needs verification)
+$1FA1: RNG index for random battles
+$1FA2: RNG index for random battle formation
+$1FA3: RNG offset for random battle formation
+$1FA4: RNG offset for random battles
+$1FA5: Veldt encounter pack
+$1FC2-$1FD1: Event words
+$1FF9 : Which monster is it
+$1FFE: SRAM Checksum (2 bytes)
+```
