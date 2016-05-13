@@ -24,6 +24,17 @@ A9 62 13    LDA #$1362   Well, only if we are in 16-bit accumulator mode
 8D E5 12    STA $12E5    Address $12E7 should commonly be #$CA, so no need to write it 
 ```
 
+### Sub-frame save corruption
+
+It should be possible to corrupt a savefile by reseting at the right time, as it is done in the Chrono Trigger TAS.
+Relevent addresses for accessing new areas are:
+```
+$1F60: World Map XY position (2 bytes)
+$1F64: Map zone (0x01FF) and flags (0xFE00) (2 bytes)
+$1FC0: Character XY position (2 bytes)
+```
+Several exploits can be used, such as reseting between X and Y position to access to world map coordinates, reseting before character position to access new positions inside a town/dongeon, or reseting between the two bytes of the map zone to access new zones. Here is a list of [[location ids|Locations]]. 
+
 ### Reminder list
 
 There are a lot of possible [[optimisations|Reminder list]] (small, mostly) that have to be kept in mind during the TAS.
