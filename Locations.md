@@ -4,12 +4,12 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 000     World of Balance
 001     World of Ruin
 002     Serpent Trench
-003     --
-004     --
-005     --
+003     Darkness (Tent, etc.)
+004     Darkness (Shadow's first dream)
+005     Darkness (Mog explains 3-party battles / various narration)
 006     Setzer's Airship (black background)
 007     Setzer's Airship--Rooms
-008     --
+008     Setzer's Airship--Room where Setzer imprisons Celes
 009     Scenario Selection Screen
 00A     Setzer's Airship, flying through the sky
 00B     Darryl's Airship, with Darryl at the helm
@@ -43,58 +43,58 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 027     Narshe-Mountain Path to Maze
 028     Narshe Caves (no enemies)
 029     Narshe Caves (beginning)
-02A     
+02A
 02B     Narshe Caves (entrance)
 02C     Underneath Narshe (doesn't work)
 02D
 02E
-02F     South Figaro (doesn't work)
+02F     South Figaro-Party being smuggled out of occupied town
 030
-031     
+031     Narshe (WoB)-Security checkpoint cave
 032     Underneath Narshe
-033
+033     Narshe (WoB)-Moogle 3-party battle area
 034
-035
-036
+035     Cave to South Figaro (WoR)-Second cave beyond the turtle
+036     Figaro Castle-"Figaro submerge mode engaged!"
 037     Figaro Castle
-038     
+038     Empty desert
 039     Figaro Castle-various rooms
-03A     
-03B     "
-03C
+03A     Figaro Castle-Throne room
+03B     Figaro Castle-miscellaneous rooms
+03C     Figaro Castle-Library
 03D     Figaro Castle-various basement rooms
 03E
-03F     
+03F
 040
 041
 042
-043
-044     Cave to South Figaro (World of Ruin)
-045     Cave to South Figaro (World of Balance)
-046     
+043     Figaro Castle-Outdoors Night with sky (coin toss in flashback)
+044     Cave to South Figaro (WoR)
+045     Cave to South Figaro (WoB post-Celes)
+046     Cave to South Figaro (WoB post-Celes)-recovery spring / up NW stairs
 047
-048
-049
+048     Cave to South Figaro (WoB pre-Celes)
+049     Cave to South Figaro (WoB pre-Celes)-recovery spring / up NW stairs
 04A     South Figaro (World of Ruin)
 04B     South Figaro (World of Balance)
-04C     
-04D
-04E
+04C     South Figaro-Inn
+04D     South Figaro-Arsenal
+04E     South Figaro-Cafe
 04F
-050
+050     South Figaro-Chocobo Stable
 051     South Figaro-Large House
 052
 053     South Figaro-Large House, basement
 054     South Figaro-Duncan's House, basement
-055     
+055     South Figaro-Item Shop
 056     South Figaro-Duncan's House
-057     
+057     South Figaro-Basement with enemies
 058     South Figaro-Inn
-059     
+059     South Figaro-Basement 2
 05A
-05B
+05B     South Figaro-Docks
 05C
-05D
+05D     Sabin's House-outdoors
 05E     Nikeah (?)-Some rooms (as well as Cid's house on the Solitary Island)
 05F     Mt. Kolts entrance
 060     Mt. Kolts-Outside 1
@@ -130,32 +130,32 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 07E     Doma Castle-dimmed rooms with enemies (from Cyan's dream)
 07F     Duncan's House--World of Ruin
 080
-081
+081     Mountaintop overlook with birds (ending)
 082     Phantom Forest--Recovery Spring (unused?)
 083     Crazy Old Man's House--World of Ruin
 084     Phantom Forest--Entrance
 085     Phantom Forest--Recovery Spring
 086     Phantom Forest--Exit
 087     Phantom Forest--to train platform
-088
+088     Waterfall cliff bridge with birds (ending)
 089     Phantom Train Platform--Train left, Cyan sad
 08A     Phantom Train Platform (unused?)
-08B
+08B     Phantom Train Platform--Ghosts board, train leaves
 08C
-08D
+08D     Phantom Train--After detaching rear cars
 08E     Phantom Train
-08F
+08F     Phantom Train--Cyan's Dream
 090     Phantom Train--Switch car, from Cyan's dream
 091     Phantom Train--Seating car
 092     Phantom Train--Engine room
 093     Phantom Train--Dining car
-094
+094     Mobliz (Terra's flashback in WoR)--Light of Judgement attack 
 095     Phantom Train--Seating car 2
-096
+096     Mobliz--cave under soldier's house (only after first Phunbaba fights)
 097     Phantom Train--Rroom car 1
 098     Phantom Train--Car with ghost
 099     Phantom Train--Save point
-09A
+09A     Mobliz (WoR)--Children's cave under mailman's house
 09B     Baren Falls--Cave
 09C     Baren Falls--Cliff
 09D     Mobliz--World of Balance
@@ -172,33 +172,33 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 0A8     River leading to Serpent Trench
 0A9     Nikeah--World of Balance
 0AA     Riverbank with Clyde and Baram
-0AB     
+0AB     Nikeah--Inn
 0AC
 0AD
-0AE
+0AE     Phantom Forest--Leading to train platform (Shadow's second dream)
 0AF     Serpent Trench--Caves
 0B0     Mt. Zozo--Outside
 0B1     Mt. Zozo--Outside, cliff with treasure chest
 0B2     Mt. Zozo--Outside, cliff connecting dragon room to Cyan's room
 0B3     Mt. Zozo--First inner chamber
-0B4     
+0B4     Mt. Zozo--Cyan's cave
 0B5     Mt. Zozo--Cliff outside Cyan's room
-0B6
-0B7
-0B8
+0B6     Thamasa--Shadow's 4th dream
+0B7     Mobliz--Children's cave (ending)
+0B8     Mobliz--Outdoors (ending)
 0B9     Colloseum Builder's House--World of Balance
 0BA
 0BB     Nikeah--Port        
 0BC     Kohlingen--World of Balance
 0BD     Kohlingen--World of Ruin
-0BE
+0BE     Whitewater river with birds (ending)
 0BF     Kohlingen--Inn
 0C0     Kohlingen--?
 0C1     Kohlingen--Arsenal
 0C2     Kohlingen--General Store
-0C3     
+0C3     Kohlingen--Crazy man's house
 0C4
-0C5
+0C5     Kohlingen--Rachel's house
 0C6     Jidoor--World of Balance
 0C7
 0C8     Jidoor--Auction House
@@ -206,16 +206,16 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 0CA     Jidoor--Relics
 0CB     Jidoor--Armor Shop
 0CC     Jidoor--Weapon Shop
-0CD     
+0CD     Jidoor--Chocobo Stable
 0CE     Jidoor--Inn
 0CF     Jidoor--Owzer's House (dimmed, enemies)
 0D0     Jidoor--Owzer's House (dimmed, no enemies)
 0D1     Jidoor--Owzer's House
-0D2
-0D3
-0D4
-0D5
-0D6
+0D2     Doma Castle--Ending without Cyan
+0D3     Narshe--Mountaintop (ending without Mog / without Umaro)
+0D4     Gogo's Lair--Bridges (ending without Gogo)
+0D5     Crescent Mountain--Caves (ending without Gau)
+0D6     Setzer and Daryll's cliff (Setzer's flashback)
 0D7     Airship flying scene
 0D8     Gestahl, Madonna, and Maduin outside Esperville
 0D9     Esperville
@@ -233,13 +233,13 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 0E5
 0E6
 0E7     Opera House--Stage, dancing
-0E8
+0E8     Opera House--Backstage & catwalk door (WoB post-Ultros / WoR)
 0E9     Opera House--Stage, fighting
-0EA     
+0EA     Opera House--Overture to the opera
 0EB     Opera House--Rafters
 0EC     Opera House--Castle Scene
-0ED
-0EE
+0ED     Opera House--Entrance
+0EE     Opera House--Disabled backstage & catwalk door / dressing room
 0EF     Opera House--Rafters (alone)
 0F0     Vector--After Magitek Factory
 0F1     Vector--Imperial Castle, cranes
@@ -252,24 +252,24 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 0F8     Vector--Armor Shop
 0F9     Vector--?
 0FA     Vector--Imperial Castle, inside
-0FB
+0FB     Vector--Imperial Castle, banquet hall
 0FC
 0FD     Vector--on fire
-0FE
-0FF
-100
+0FE     Ending - Cyan's / Mog's / Gogo's scenes
+0FF     Ending - Setzer's scene
+100     Ending - Umaro's scene
 101
-102
-103
-104
-105
+102     Ending - Edgar and Sabin's scene
+103     Ending - Falcon flies out of Kefka's tower
+104     Ending - Locke and Celes' scene
+105     Ending - Gau's / Shadow's / Strago's scenes
 106     Magitek Factory--Inside
 107     Magitek Factory--Inside, 2nd
 108     Magitek Factory--Chamber where Shiva and Ifrit are found
 109     Magitek Factory (unused?)
 10A     Magitek Factory--Elevator with Cid
 10B
-10C
+10C     Ending - Terra's scene
 10D     Magitek Factory--Stairs
 10E     Magitek Factory--Save Point
 10F     Magitek Research Facility
@@ -278,18 +278,18 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 112     Magitek Research Facility--Tube Room
 113     
 114     The place Zone Eater sucks you into
-115
+115     Gogo's Lair, short passage past moving ceiling
 116     Gogo's Room
-117
+117     Gogo's Lair, save point
 118
-119     Umaro's Lair
+119     Umaro's Cair
 11A
-11B
-11C     Maranda--World of Balance
-11D     Doma (after liberation?)
+11B     Umaro's Cave--Umaro's lair
+11C     Maranda (WoB)
+11D     Doma (WoB, after the poisoning / WoR)
 11E
 11F     Kefka's Domain--Guardian top room
-120     (?)--Inn
+120     Maranda--Inn
 121     (?)--Weapon Shop
 122     (?)--Armor Shop
 123     Kefka's Domain--Guardian Room
@@ -303,7 +303,7 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 12B     Daryll's Tomb--Basement 2
 12C     Daryll's Tomb--Basement 3
 12D     Daryll's Tomb--Long Staircase
-12E
+12E     Thamasa (ending)
 12F     Kefka's Domain
 130     Kefka's Domain--Corridor
 131     Tzen--World of Ruin, predestruction
@@ -318,7 +318,7 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 13A     Phoenix Cave--Foggy Lava Room
 13B     Phoenix Cave--Top Level
 13C
-13D
+13D     Cyan's Dream--Psychedelic stairs
 13E     Phoenix Cave--Entrance
 13F     Mountain Cliff from Cyan's dream
 140     Mines from Cyan's dream
@@ -350,7 +350,7 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 15A     Thamasa--Inn
 15B     Thamasa--Item Shop
 15C     Thamasa--Elder's House
-15D
+15D     Thamasa--Strago's house
 15E
 15F     Thamasa--Burning House
 160     Kefka's Domain--Magitek Research Facility
@@ -377,12 +377,12 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 175     Cave near Thamasa, outside cliffs, left
 176     Cave near Thamasa, outside cliffs, right
 177     Cave near Thamasa, Esper room
-178
+178     Floating Island, outdoors, without background clouds (end of the WoB)
 179     Imperial Base
 17A     Rooms in Vector and Imperial Base
 17B     "
 17C     Large Overworld Map (from Floating Island)
-17D
+17D     Mountain cliffs, collapsing (end of the WoB)
 17E     Cave to the Sealed Gate
 17F     Cave to the Sealed Gate--Basement 1
 180     Cave to the Sealed Gate--Basement 1 (Lava colored)
@@ -390,15 +390,15 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 182     Cave to the Sealed Gate--Basement 4
 183     Cave to the Sealed Gate--Basement 4
 184
-185
+185     Town-like, ground splits open (end of the WoB)
 186     Land that rises and breaks for the World of Ruin
 187     Sealed Gate
 188     Jidoor--Floating Island casting shadow
 189     Floating Island--being destroyed, Naughtys attack
 18A     Floating Island
 18B     Piece of land that gets torn apart
-18C     Cid's House on Solitary Island--Outside
-18D
+18C     Solitary Island--Outside House
+18D     Solitary Island--Inside House
 18E     Solitary Island--Beach
 18F     Solitary Island--Cliff
 190     Solitary Island--Beach
@@ -433,6 +433,7 @@ Phantom Train - Tail           | 0092 | 14-0A
 Phantom Train - Middle         | 0095 | 18-06
 Phantom Train - Head           | 0099 | 08-09
 South Figaro - Duncan          | 0054 | 35-39
+South Figaro - Basement        | 0058 | 0B-22
 Magitek Factory                | 010E | 19-0A
 Minecart                       | 0110 | 03-37
 Cave to the Sealed Gate        | 0182 | 4A-35
