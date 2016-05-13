@@ -1,8 +1,6 @@
 This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and complete by me.
 
 ```
-Locations
-
 000     World of Balance
 001     World of Ruin
 002     Serpent Trench
@@ -44,9 +42,9 @@ Locations
 026     Moogle's Cave
 027     Narshe-Mountain Path to Maze
 028     Narshe Caves (no enemies)
-029     Narhse Caves (beginning)
+029     Narshe Caves (beginning)
 02A     
-02B
+02B     Narshe Caves (entrance)
 02C     Underneath Narshe (doesn't work)
 02D
 02E
@@ -98,31 +96,31 @@ Locations
 05C
 05D
 05E     Nikeah (?)-Some rooms (as well as Cid's house on the Solitary Island)
-05F
-060     Mt. Kolts
-061     Mt. Kolts with Fog
-062     Mt. Kolts-last area (where Vargas is)
+05F     Mt. Kolts entrance
+060     Mt. Kolts-Outside 1
+061     Mt. Kolts-Outside with Fog
+062     Mt. Kolts-Last area (where Vargas is)
 063
 064     Mt. Kolts-Inner caves
-065     
-066
-067
+065     Mt. Kolts-Exit
+066     Mt. Kolts-Outside 2
+067     Mt. Kolts-Save Point
 068
 069     Classroom-Advanced Battle Tactics
 06A     Classroom-Battle Tactics
 06B     Classroom-Environmental Science
-06C     
+06C     Returners' Hideout-Outside
 06D     Returners' Hideout
-06E
+06E     Returners' Hideout-Rooms
 06F     Returners' Hideout-Inn
-070
+070     Returners' Hideout-Corridor to River
 071     Lete River
 072     Lete River-Inner Caves
 073     Crazy Old Man's House
 074     Albrook-Shops
 075     Imperial Camp
 076
-077
+077     Imperial Camp (unused?)
 078     Doma Castle-from poison scene?
 079     Doma Castle-World of Balance
 07A
@@ -133,7 +131,7 @@ Locations
 07F     Duncan's House--World of Ruin
 080
 081
-082
+082     Phantom Forest--Recovery Spring (unused?)
 083     Crazy Old Man's House--World of Ruin
 084     Phantom Forest--Entrance
 085     Phantom Forest--Recovery Spring
@@ -141,7 +139,7 @@ Locations
 087     Phantom Forest--to train platform
 088
 089     Phantom Train Platform--Train left, Cyan sad
-08A
+08A     Phantom Train Platform (unused?)
 08B
 08C
 08D
@@ -229,7 +227,7 @@ Locations
 0DF
 0E0     
 0E1     Zozo--Buildings
-0E2     "
+0E2     Zozo--Espers
 0E3
 0E4
 0E5
@@ -243,8 +241,8 @@ Locations
 0ED
 0EE
 0EF     Opera House--Rafters (alone)
-0F0     
-0F1
+0F0     Vector--After Magitek Factory
+0F1     Vector--Imperial Castle, cranes
 0F2     Vector
 0F3     Vector--Imperial Castle
 0F4     Vector--Imperial Castle, roof
@@ -268,15 +266,15 @@ Locations
 106     Magitek Factory--Inside
 107     Magitek Factory--Inside, 2nd
 108     Magitek Factory--Chamber where Shiva and Ifrit are found
-109
+109     Magitek Factory (unused?)
 10A     Magitek Factory--Elevator with Cid
 10B
 10C
-10D
-10E
-10F
-110
-111
+10D     Magitek Factory--Stairs
+10E     Magitek Factory--Save Point
+10F     Magitek Research Facility
+110     Magitek Factory--Room before Minecart
+111     Magitek Research Facility--Number 024
 112     Magitek Research Facility--Tube Room
 113     
 114     The place Zone Eater sucks you into
