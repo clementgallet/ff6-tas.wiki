@@ -288,16 +288,16 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 11C     Maranda--World of Balance
 11D     Doma (after liberation?)
 11E
-11F     Kefka's Domain
+11F     Kefka's Domain--Guardian top room
 120     (?)--Inn
 121     (?)--Weapon Shop
 122     (?)--Armor Shop
-123
-124
-125     Kefka's Domain
-126     Kefka's Domain
-127     Kefka's Domain
-128     "
+123     Kefka's Domain--Guardian Room
+124     Kefka's Domain--Platform Switch
+125     Kefka's Domain--Inside Cave
+126     Kefka's Domain--Inside Cave
+127     Kefka's Domain--Inside Cave
+128     Kefka's Domain--Inferno top room
 129     Daryll's Tomb
 12A     Daryll's Tomb--Basement 1
 12B     Daryll's Tomb--Basement 2
@@ -305,7 +305,7 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 12D     Daryll's Tomb--Long Staircase
 12E
 12F     Kefka's Domain
-130
+130     Kefka's Domain--Corridor
 131     Tzen--World of Ruin, predestruction
 132     Tzen--World of Ruin, postdestruction
 133     Jidoor (WoR)--Item Shop
@@ -330,17 +330,17 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 146     Albrook--Weapon Shop
 147     Albrook--Armor Shop
 148     Albrook--Item Shop
-149     
+149     Kefka's Domain--Factory
 14A     Albrook--Cafe
-14B     
+14B     Kefka's Domain--Prison
 14C     Albrook--Docks
 14D     
 14E     Kefka's Domain--Main Area
-14F     
+14F     Kefka's Domain--Dragon room
 150     Final Room--Confrontation with Kefka
 151     Kefka's Domain--Room with Weights and Switches
-152     
-153
+152     Kefka's Domain--Inside Cave
+153     Kefka's Domain--Inside Cave
 154     Thamasa--World of Balance
 155     Thamasa--World of Balance (people lying on ground)
 156
@@ -353,10 +353,10 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 15D
 15E
 15F     Thamasa--Burning House
-160     Magitek Research Facility
+160     Kefka's Domain--Magitek Research Facility
 161     Cave in the Veldt
-162     Kefka's Domain--Goddess room, etc.
-163
+162     Kefka's Domain--Goddess room, Dragon
+163     Kefka's Domain--Three switches room
 164     Final Room--Confrontation with Kefka
 165     Final Room--Confrontation with Kefka
 166     Floating Island--Save Point
@@ -411,9 +411,9 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 197     Ancient Castle--Entrance
 198     Ancient Castle--Basement 1
 199     Kefka's Domain--Pipe Room
-19A     Kefka's Domain
-19B
-19C
+19A     Kefka's Domain--Factory
+19B     Kefka's Domain--Switches before Kefka
+19C     Kerka's Domain--Save Point after Poltergeist
 19D     Colloseum--Rooms
 19E
 ```
