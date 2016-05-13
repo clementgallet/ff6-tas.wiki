@@ -420,4 +420,25 @@ Locations
 19E
 ```
 
-
+Here is a (incomplete) list of save points (WoB for now)
+```
+Map                            | ID   | Coords
+Narshe cave entrance           | 002B | 67-2F
+Narshe cave                    | 0032 | 42-29
+Narshe class room              | 006B | 3C-20
+Mt. Kolts                      | 0067 | 39-08
+Returners Hideout              | 006E | 32-27
+Lete River                     | 0072 | 14-15
+Lete River                     | 0072 | 06-0D
+Scenario Choice                | 0009 | 08-06
+Phantom Train - Tail           | 0092 | 14-0A
+Phantom Train - Middle         | 0095 | 18-06
+Phantom Train - Head           | 0099 | 08-09
+South Figaro - Duncan          | 0054 | 35-39
+Magitek Factory                | 010E | 19-0A
+Minecart                       | 0110 | 03-37
+Cave to the Sealed Gate        | 0182 | 4A-35
+Esper Cave                     | 0177 | 08-2C
+Floating Continent - beginning | 018A | 07-0C
+Floating Continent - cave      | 0166 | 08-0A
+```
