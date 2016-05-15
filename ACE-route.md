@@ -13,3 +13,9 @@ Here is the current route:
 5. Go to Phantom Train from the Forest exit, and go to the first save point. Save on slot 3 and reset after `1F64` has been written.
 
 6. Load save slot 3, take the Gold Hairpin and ACE
+
+Still to be determined:
+
+- What coords to choose from uninitialized RAM?
+- How to move quickly to Vector or Phantom Train. From Narshe, it requires several resets and much walking. Maybe take a chocobo and manage to keep it across savefile?
+- Steps 2-4 can be done in different orders, the only constraint is: no battle after Kefka at Narshe without Shadow.
