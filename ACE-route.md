@@ -1,0 +1,15 @@
+Getting one of the following items: X-Ether, Charm Bangle, Gold Hairpin and Czarina Ring, can lead to ACE on the JP version. Using sub-frame reset, we can get one of these items much quicker than planned.
+
+Here is the current route:
+
+1. Reach the first save point and save (no reset) on slot 3. Escape Narshe by saving again, only up to address `$1F64`, leaving the rest at value 0. By reloading the save, you will appear in the WoB World Map (id `0000`) at the coordinates specified by uninitialized RAM (TBD which coordinates are optimal).
+
+2. Go to Kohlingen and recruit Shadow.
+
+3. Go to Narshe, buy Sprint Shoes, go up to the snowfield and beat Kefka. After the fight, take Sabin and Cyan (and Shadow?), and leave Narshe on coord X=0F. Save on slot 3 and reset after `$1FC0` has been written.
+
+4. Reach Vector, and enter Magitek Factory until the save file behind Ifrit. Save on slot 3 and reset after `1F65` has been written.
+
+5. Go to Phantom Train from the Forest exit, and go to the first save point. Save on slot 3 and reset after `1F64` has been written.
+
+6. Load save slot 3, take the Gold Hairpin and ACE
