@@ -33,7 +33,7 @@ $1F60: World Map XY position (2 bytes)
 $1F64: Map zone (0x01FF) and flags (0xFE00) (2 bytes)
 $1FC0: Character XY position (2 bytes)
 ```
-Several exploits can be used, such as reseting between X and Y position to access to world map coordinates, reseting before character position to access new positions inside a town/dongeon, or reseting between the two bytes of the map zone to access new zones. Here is a list of [[location ids|Locations]]. 
+Several exploits can be used, such as reseting between X and Y position to access to world map coordinates, reseting before character position to access new positions inside a town/dongeon, or reseting between the two bytes of the map zone to access new zones. Here is a list of [[location ids|Locations]]. For the JP version, we can try to get one of the four items to get ACE, here is the [[working route|ACE route]]
 
 ### Reminder list
 
