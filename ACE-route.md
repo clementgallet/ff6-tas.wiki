@@ -1,5 +1,28 @@
 Getting one of the following items: X-Ether, Charm Bangle, Gold Hairpin and Czarina Ring, can lead to ACE on the JP version. Using sub-frame reset, we can get one of these items much quicker than planned.
 
+Here is the locations of each item:
+```
+Czarina Ring:
+- Drop from Air Force -- IAF WoB
+- Shop in Nikeah WoR, South Figaro WoR, Jidoor WoR and Thamasa WoR
+
+Gold Haipin:
+- Lone Wolf -- Narshe WoB post airship
+- Chest in Mt Zozo (WoR)
+- Chest in Ancient Castle (WoR)
+- Bet Crystal Orb at the Colosseum (WoR)
+
+Charm Bangle:
+- Price at Vector Banquet (WoB)
+- Bet Snow Muffler at the Colosseum (WoR)
+
+X-Ether:
+- Steal from Laser Gun -- IAF WoB
+- Chest in Umaro's Cave (WoR)
+- Chest in Ancient Castle (WoR)
+- Treasure from Locke (WoR)
+```
+
 Here is the current route:
 
 1. Reach the first save point and save (no reset) on slot 3. Escape Narshe by saving again, only up to address `$1F64`, leaving the rest at value 0. By reloading the save, you will appear in the WoB World Map (id `0000`) at the coordinates specified by uninitialized RAM (TBD which coordinates are optimal).
