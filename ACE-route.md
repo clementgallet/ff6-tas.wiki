@@ -18,4 +18,5 @@ Still to be determined:
 
 - What coords to choose from uninitialized RAM?
 - How to move quickly to Vector or Phantom Train. From Narshe, it requires several resets and much walking. Maybe take a chocobo and manage to keep it across savefile?
+- Also, we could actually use boats to move quickly between towns!
 - Steps 2-4 can be done in different orders, the only constraint is: no battle after Kefka at Narshe without Shadow.
