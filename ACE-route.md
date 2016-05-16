@@ -1,3 +1,40 @@
+### Early Narshe Exit
+
+Things we can do when exiting Narshe early with Terra, Vicks and Wedge. Glitched characters are characters with the Terra sprite, generally level 0, not participating in any fight, but present for cutscenes. Having only glitched characters triggers an instant Game Over during a fight.
+
+- Go to the snowfields in Narshe and trigger the Kefka at Narshe sequence. At the end you will be able to select a party between Cyan, Edgar, Sabin, Celes, Locke, Gau. All members are glitched.
+- Go to Zozo and beat Dadaluma. You will have the option of composing your party among Terra, Cyan, Edgar, Sabin, Vicks, Wedge, Celes, Locke. Celes takes the mandatory 4th slot, and Locke is placed in a glitched 5th slot. If you choose less that 4 members, you can make Locke appear in the party by freeing the 4th slot and trigger a menu update. All party members are glitched.
+- Go to the Imperial Camp to trigger the Doma episode. Either exit after Cyan has beaten Leader (+glitched Cyan in party) or do the entire Imperial Camp (+playable Cyan and glitched Sabin)
+- Recruit Shadow in Kohlingen
+- Infiltrate the Magitek Factory until after Number 024
+- Go to the Cave of the Sealed Gate, and open the Gate. Then go to Vector and do the banquet. Then ship to Thamasa. Game will softlock when talking to Strago.
+
+From WoR World Map:
+
+- Go to Tzen and recruit Sabin
+- Go to the Colosseum
+- Save Cid (does not give Celes in the party)
+- Enter Narshe, and go up past the Snowfields to fight Tritoch and enter Umaro's Cave
+- Enter Narshe by the secret passage and recruit Mog
+
+Things that softlocks
+
+- Go to Arvis's house in Narshe. Both doors are locked.
+- Talking to Edgar in Figaro Castle
+- Enter Sabin's house without Sabin
+- Talking to Shadow in South Figaro
+- Talking to Vargas without Locke and/or Edgar
+- Talking to Banon in Returners Hideout without the required characters
+- Talking to Shadow in front of the Old Man house
+- Enter Phantom Train without Sabin or Cyan
+- Jump in the waterfall without Sabin or Cyan
+- Take the ship in Nikeah without Sabin and/or Cyan
+- Enter Doma (even with Cyan)
+- Cid cutscene in the Magitek Factory
+- Trying to ship from Albrook (need to enter the port from WoR Albrook)
+- Meet Gau in the WoR Veldt. He is untargetable and we cannot escape the fight
+- Save Shadow in the Cave of the Veldt. You won't be able to exit Strago's House
+
 ### ACE Items
 
 Getting one of the following items: X-Ether, Charm Bangle, Gold Hairpin and Czarina Ring, can lead to ACE on the JP version. Using sub-frame reset, we can get one of these items much quicker than planned.
