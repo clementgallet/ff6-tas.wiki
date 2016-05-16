@@ -421,7 +421,8 @@ This list was taken from http://www.rpglegion.com/ff6/hack/ff3info.txt and compl
 Here is a (incomplete) list of save points (WoB for now)
 ```
 Map                            | ID   | Coords
-Narshe cave entrance           | 002B | 67-2F
+-----------------WoB-------------------------
+Narshe cave entrance           | 0029 | 67-2F
 Narshe cave                    | 0032 | 42-29
 Narshe class room              | 006B | 3C-20
 Mt. Kolts                      | 0067 | 39-08
@@ -434,10 +435,31 @@ Phantom Train - Middle         | 0095 | 18-06
 Phantom Train - Head           | 0099 | 08-09
 South Figaro - Duncan          | 0054 | 35-39
 South Figaro - Basement        | 0058 | 0B-22
+Narshe - Kefka fight           | 0016 | 19-05
 Magitek Factory                | 010E | 19-0A
 Minecart                       | 0110 | 03-37
+Magitek Factory Exit           |
 Cave to the Sealed Gate        | 0182 | 4A-35
 Esper Cave                     | 0177 | 08-2C
 Floating Continent - beginning | 018A | 07-0C
 Floating Continent - cave      | 0166 | 08-0A
+-----------------WoR-------------------------
+Daryll's Tomb
+Narshe Snowfields              | 0022 | 19-05
+Mt. Zozo
+Cave of the Veldt              | 0161 | 39-2C
+Jidoor - Owzer's Mansion
+Ebot's Rock
+Cyan's Soul
+Cyan's Dream - Phantom Train A
+Cyan's Dream - Phantom Train B
+Cyan's Dream - Doma Castle
+Cave to the Ancient Castle
+Gogo's Cave
+Phoenix Cave
+Kefka's Tower - Inferno        | 019A | 25-11
+Kefka's Tower - Guardian       | 0123 | 0C-0C
+Kefka's Tower - Doom           | 0163 | 40-0B
+Kefka's Tower - Goddess        | 0162 | 0C-1F
+Kefka's Tower - Poltergeist    | 019C | 52-2F
 ```
