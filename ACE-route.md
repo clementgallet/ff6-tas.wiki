@@ -25,28 +25,60 @@ X-Ether:
 - Treasure from Locke (WoR)
 ```
 
-### Current route
+### Route A: Kefka/Phantom
 
 1. Reach the first save point and save (no reset) on slot 3. Escape Narshe by saving again, only up to address `$1F64`, leaving the rest at value 0. By reloading the save, you will appear in the WoB World Map (id `0000`) at the coordinates specified by uninitialized RAM (TBD which coordinates are optimal).
 
-2. Go to Kohlingen and recruit Shadow.
+2. Go to Narshe, buy Sprint Shoes and other necessary equipment (Earrings? Wall Ring? Magus Hat?), go up to the snowfield and beat Kefka. After the fight, take Sabin and Cyan, and leave Narshe on coord X=0F. Save on slot 3 and reset after `$1FC0` has been written.
 
-3. Go to Narshe, buy Sprint Shoes, go up to the snowfield and beat Kefka. After the fight, take Sabin and Cyan (and Shadow?), and leave Narshe on coord X=0F. Save on slot 3 and reset after `$1FC0` has been written.
+3. Go to Kohlingen and recruit Shadow, without triggering any fight
 
 4. Reach Vector, and enter Magitek Factory until the save file behind Ifrit. Save on slot 3 and reset after `1F65` has been written.
 
 5. Go to Phantom Train from the Forest exit, and go to the first save point. Save on slot 3 and reset after `1F64` has been written.
 
-6. Load save slot 3, take the Gold Hairpin and ACE
+6. Load save slot 3 (Cave to the Ancient Castle), take the Gold Hairpin and ACE
 
 Still to be determined:
-
+- Kefka fight:
+-- Heal at the Narshe bucket to remove Magitek status, use Terra's DA (with Earrings/Magus Hat/LVLup?)
+-- Use TekMissile (with Earrings/Magus Hat/LVLup?)
+-- Use TekMissile and Black Belt for DA (buying BB at Tzen meaning Magitek Factory before Kefka?)
 - What coords to choose from uninitialized RAM?
-- How to move quickly to Vector or Phantom Train. From Narshe, it requires several resets and much walking. Maybe take a chocobo and manage to keep it across savefile?
-- Also, we could actually use boats to move quickly between towns!
-- Steps 2-4 can be done in different orders, the only constraint is: no battle after Kefka at Narshe without Shadow.
+- How to move quickly to Vector or Phantom Train. From Narshe, it requires several resets and much walking. Maybe take a chocobo?
 
-### Alternate routes
+### Route B: WoR/Umaro
 
-- Go to the Imperial Camp and follow the script until the end. You will now have Cyan and Sabin in the team, so you can go to the Phantom Train without doing Kefka at Narshe.
-- Go to Kefka at Narshe, use the Save Point to warp to Gogo's Lair. Exit using the pillar to be on the WoR World Map. Reach Narshe from the WoR, beat Tritoch to access Umaro's Lair and grab the X-Ether.
+1. Reach the first save point and escape Narshe.
+
+2. Go to Kohlingen and recruit Shadow (or just rename him)
+
+3. Reach Vector, and enter Magitek Factory until the save file behind Ifrit. Save on slot 3 and reset after `1F65` has been written.
+
+4. Go to Narshe, go up to the snowfield. Save on slot 3 and reset after `1F64` has been written.
+
+5. Load save slot 3 (Gogo's Lair), and exit to the WoR World Map
+
+6. Warp close to Narshe and enter from WoR. Beat Tritoch and enter Umaro's Lair. Grab X-Ether and ACE
+
+### Route C: Imperial/Phantom
+
+1. Reach the first save point and escape Narshe.
+
+2. Go to Kohlingen and recruit Shadow (or just rename him)
+
+3. Reach Vector, and enter Magitek Factory until the save file behind Ifrit. Save on slot 3 and reset after `1F65` has been written.
+
+4. Go the Imperial Camp and do the entire script until the end, where you get Cyan and Sabin in the team.
+
+5. Go to Phantom Train from the Forest exit, and go to the first save point. Save on slot 3 and reset after `1F64` has been written.
+
+6. Load save slot 3 (Cave to the Ancient Castle), take the Gold Hairpin and ACE
+
+### Route D: Tzen/Phantom
+
+Same as Route C except do half of Imperial Camp until you get Cyan, then exit. Reach WoR like in route B and go to Tzen WoR. Get Sabin here. Go the Phantom Train.
+
+### Route E: Zozo/Phantom
+
+Same as Route C except do Zozo instead of Imperial Camp to get Cyan and Sabin
