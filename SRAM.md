@@ -1,6 +1,8 @@
 ```
 $1600-$1FFF : Data that is stored to Save-RAM
 $1600-$184F : Character data (592 bytes, 37 bytes each character)
+              Order of characters: Terra, Locke, Cyan, Shadow, Edgar, Sabin, Celes, Strago,
+                                   Relm, Setzer, Mog, Gau, Gogo, Umaro, #14 (Vicks, Banon, Leo), #15 (Wedge)
 $1600: Outside battle character Sprite set
 $1601: Outside battle character Level adjustment factor (among other things)
 $1602: Outside battle character Name (6 bytes)
