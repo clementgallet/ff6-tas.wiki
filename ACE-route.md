@@ -72,10 +72,10 @@ X-Ether:
 6. Take the chocobo and reach Narshe
 7. Complete Kefka at Narshe
 8. Leave Narshe and save on slot 2 and save/reset on slot 1
-9. Load save slot 1, take the chocobo and go to Kohlingen. Recruit Shadow. Remove his weapon and Save/reset on slot 2
-10. Load save slot 3 and go to coords 0B-61. Save on slot 1 and slot 3
+9. Load save slot 1, take the chocobo and go to Kohlingen. Recruit Shadow. Save/reset on slot 2
+10. Load save slot 3 and go to coords 0B-61. Save on slot 1 and maybe slot 3 depending on encounters
 11. Load save slot 2 and go to coords 57-25. Save/reset on slot 1
-12. Load save slot 3 and go to coords 0B-5B. Save on slot 2
+12. Load save slot 3 and go to coords 0B-5B. Save on slot 2 and slot 3
 13. Load save slot 1 and go to coords 66-67. Save/reset on slot 2
 14. Load save slot 3 and go to coords 0B-65. Save on slot 1
 15. Load save slot 2 and go to coords 6C-5B. Save/reset on slot 1
@@ -84,11 +84,10 @@ X-Ether:
 18. Load save slot 2, take a chocobo and go to Vector
 19. Go to coords 18-35, open and close menu, leave Vector and save on slot 1
 20. Go to Magitek Factory until first Save Point and save/reset on slot 1
-21. Load save slot 3 and go to coords 0B-56. Save on slot 3
-22. Load save slot 2, take a chocobo and go to coords A5-C0. Save/reset on slot 3
-23. Load save slot 3 and either enter Phantom Forest from North or go to coords B0-50. Save/reset on slot 3 and enter Phantom Forest from South
-24. Reach the first Save Point of Phantom Train, and save/reset on slot 1
-25. Load save slot 1 and grab X-Ether of Gold Hairpin
+21. Load save slot 2, take a chocobo and go to coords A5-C0. Save/reset on slot 3
+22. Load save slot 3 and either enter Phantom Forest from North or go to coords B0-50. Save/reset on slot 3 and enter Phantom Forest from South
+23. Reach the first Save Point of Phantom Train, and save/reset on slot 1
+24. Load save slot 1 and grab X-Ether of Gold Hairpin
 
 Still to be determined: Kefka fight:
 
