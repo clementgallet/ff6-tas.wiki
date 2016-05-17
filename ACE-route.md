@@ -64,25 +64,31 @@ X-Ether:
 
 ### Route A: Kefka/Phantom
 
-1. Reach the first save point and save (no reset) on slot 3. Escape Narshe by saving again, only up to address `$1F64`, leaving the rest at value 0. By reloading the save, you will appear in the WoB World Map (id `0000`) at the coordinates specified by uninitialized RAM (TBD which coordinates are optimal).
+Detailed Route A 
 
-2. Go to Narshe, buy Sprint Shoes and other necessary equipment (Earrings? Wall Ring? Magus Hat?), go up to the snowfield and beat Kefka. After the fight, take Sabin and Cyan, and leave Narshe on coord X=0F. Save on slot 3 and reset after `$1FC0` has been written.
-
-3. Go to Kohlingen and recruit Shadow, without triggering any fight
-
-4. Reach Vector, and enter Magitek Factory until the save file behind Ifrit. Save on slot 3 and reset after `1F65` has been written.
-
-5. Go to Phantom Train from the Forest exit, and go to the first save point. Save on slot 3 and reset after `1F64` has been written.
-
-6. Load save slot 3 (Cave to the Ancient Castle), take the Gold Hairpin and ACE
+1. Reach the first Save Point (TBD: how much experience to give to Terra)
+2. Partial save to slot 1 to create a save around 1F-06 on the World Map
+3. Load save slot 1, take the chocobo and reach coords 0B-56, save on slot 2 and on slot 3
+4. Load save slot 1, take the chocobo and reach coords 36-1A, save/reset on slot 2
+5. Load save slot 2 to appear close to the chocobo stables near Figaro
+6. Take the chocobo and reach Narshe
+7. Complete Kefka at Narshe
+8. Leave Narshe and save on slot 2 and save/reset on slot 1
+9. Load save slot 1, take the chocobo and go to Kohlingen. Recruit Shadow. Save/reset on slot 2
+10. Load save slot 3 and go to coords 0B-61. Save on slot 1 and slot 3
+11. Load save slot 2 and go to coords 57-25. Save/reset on slot 1
+12. Load save slot 3 and go to coords 0B-5B. Save on slot 2
+13. Load save slot 1 and go to coords 66-67. Save/reset on slot 2
+14. Load save slot 3 and go to coords 0B-65. Save on slot 1 and slot 3
+15. Load save slot 2 and go to coords 6C-5B. Save/reset on slot 1
+16. Load save slot 3 and go to coords 21-93. Save on slot 2
+17. Load save slot 1 and go to coords 73-65. Save/reset on slot 2
 
 Still to be determined:
 - Kefka fight:
 -- Heal at the Narshe bucket to remove Magitek status, use Terra's DA (with Earrings/Magus Hat/LVLup?)
 -- Use TekMissile (with Earrings/Magus Hat/LVLup?)
 -- Use TekMissile and Black Belt for DA (buying BB at Tzen meaning Magitek Factory before Kefka?)
-- What coords to choose from uninitialized RAM?
-- How to move quickly to Vector or Phantom Train. From Narshe, it requires several resets and much walking. Maybe take a chocobo?
 
 ### Route B: WoR/Umaro
 
