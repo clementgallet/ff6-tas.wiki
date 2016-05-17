@@ -72,7 +72,7 @@ X-Ether:
 6. Take the chocobo and reach Narshe
 7. Complete Kefka at Narshe
 8. Leave Narshe and save on slot 2 and save/reset on slot 1
-9. Load save slot 1, take the chocobo and go to Kohlingen. Recruit Shadow. Sell his weapon and Save/reset on slot 2
+9. Load save slot 1, take the chocobo and go to Kohlingen. Recruit Shadow. Remove his weapon and Save/reset on slot 2
 10. Load save slot 3 and go to coords 0B-61. Save on slot 1 and slot 3
 11. Load save slot 2 and go to coords 57-25. Save/reset on slot 1
 12. Load save slot 3 and go to coords 0B-5B. Save on slot 2
