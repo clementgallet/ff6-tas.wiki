@@ -90,11 +90,11 @@ X-Ether:
 24. Reach the first Save Point of Phantom Train, and save/reset on slot 1
 25. Load save slot 1 and grab X-Ether of Gold Hairpin
 
-Still to be determined:
-- Kefka fight:
--- Heal at the Narshe bucket to remove Magitek status, use Terra's DA (with Earrings/Magus Hat/LVLup?)
--- Use TekMissile (with Earrings/Magus Hat/LVLup?)
--- Use TekMissile and Black Belt for DA (buying BB at Tzen meaning Magitek Factory before Kefka?)
+Still to be determined: Kefka fight:
+
+- Heal at the Narshe bucket to remove Magitek status, use Terra's DA (with Earrings/Magus Hat/LVLup?)
+- Use TekMissile (with Earrings/Magus Hat/LVLup?)
+- Use TekMissile and Black Belt for DA (buying BB at Tzen?)
 
 ### Route B: WoR/Umaro
 
