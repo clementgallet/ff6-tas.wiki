@@ -1,6 +1,7 @@
 ## Destination addresses
 
 Possible addresses seems to be:
+* 0Exx
 * AExx
 * E3xx
 * E6xx
