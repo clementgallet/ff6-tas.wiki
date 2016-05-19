@@ -95,6 +95,7 @@ AE/60E2: 5C 7A 8D C1  JML $C18D7A  Will call TCS then RTS.
 
 ## JSL (22) opcode
 
+```
 C1/00009D
 C1/000129
 C1/0001A0
@@ -153,6 +154,7 @@ C1/B91230
 C1/B91230
 C1/B91230
 C1/BF0043
+```
 
 ## Intermediate jump
 
@@ -170,3 +172,27 @@ RTS
 ```
 
 So by filling $0E and $0F carefully, we can write many addresses in $11 and $12. As the stack pointer is on $11, it will return to the 16bit address $11.
+
+```
+frame count: xxxabcde fghijklm
+return address: ghijklm1 abcdefgh
+and 40 < xxxabcde < 57
+```
+opcode 22 pistes:
+
+```
+C1/8518A9
+C1/9D1A1A
+C1/9D1A1A
+```
+
+JSL A41E20: C1/A21C, C1/A239, C1/A256, C1/A276, C1/A30C, C1/A32E (C1/A32B, C1/A329, C1/A328), C1/A3CE, C1/A3E6
+
+$11 = A32B and $14 = 0 works!
+
+```
+Return address: 10100011 00101010 (A32A)
+Frame count: xxx00101 01010001 (X5 51)
+Chosen frame count: 01000101 01010001 (45 51)
+Whole setup is: $0E = 51, $0F = 45, $10 = CE
+```
