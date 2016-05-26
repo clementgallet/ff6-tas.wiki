@@ -91,14 +91,13 @@ auto Random::operator()(uint result) -> uint {
 }
 ```
 
-```
+```c++
 auto System::power() -> void {
   random.seed((uint)time(0));
-
   cpu.power();
 ```
 
-```
+```c++
 auto CPU::power() -> void {
   for(auto& byte : wram) byte = random(0x55);
 ```
