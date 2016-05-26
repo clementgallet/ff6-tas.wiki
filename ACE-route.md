@@ -103,7 +103,7 @@ Add something to end the fight cleanly like:
 23. Reach the first Save Point of Phantom Train, and save/reset on slot 1
 24. Load save slot 1 and grab X-Ether of Gold Hairpin
 
-Kefka fight: lv5 + earrings + magitek
+Kefka fight: lv5 + earrings + magitek. Remove Buckler after Kefka!
 
 ### Route B: WoR/Umaro
 
