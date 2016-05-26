@@ -106,13 +106,13 @@ auto CPU::power() -> void {
 
 1. Reach the first Save Point (TBD: how much experience to give to Terra)
 2. Partial save to slot 1 to create a save around 1F-06 on the World Map
-3. Load save slot 1, take the chocobo and reach coords 0B-56, save on slot 2 and on slot 3
-4. Load save slot 1, take the chocobo and reach coords 36-1A, save/reset on slot 2
+3. Load save slot 1, reach coords 0B-56, save on slot 2 and on slot 3
+4. Load save slot 1, reach coords 34-33, save/reset on slot 2
 5. Load save slot 2 to appear close to the chocobo stables near Figaro
 6. Take the chocobo and reach Narshe
 7. Complete Kefka at Narshe
 8. Leave Narshe and save on slot 2 and save/reset on slot 1
-9. Load save slot 1, take the chocobo and go to Kohlingen. Recruit Shadow. Save/reset on slot 2
+9. Load save slot 1, go to Kohlingen. Recruit Shadow. Save/reset on slot 2
 10. Load save slot 3 and go to coords 0B-61. Save on slot 1 and maybe slot 3 depending on encounters
 11. Load save slot 2 and go to coords 57-25. Save/reset on slot 1
 12. Load save slot 3 and go to coords 0B-5B. Save on slot 2 and slot 3
