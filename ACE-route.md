@@ -80,7 +80,7 @@ Add something to end the fight cleanly like:
 
 Relevent code:
 
-```
+```c++
 auto Random::seed(uint seed) -> void {
   iter = seed;
 }
