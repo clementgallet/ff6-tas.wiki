@@ -62,6 +62,20 @@ X-Ether:
 - Treasure from Locke (WoR)
 ```
 
+### ACE code
+
+```
+Code to input (X = 0x97):
+C2 20         REP #$20       16-bit accumulator
+A9 62 13      LDA #$1362
+9D 4E 12      STA $124E,x    ($12E5)
+69 7F 02      ADC #$027F     (A=$15E1)
+1B            TCS
+Add something to end the fight cleanly like:
+5C 97 48 C2   JML $C24897 (Call Warp. US address!!!)
+60            RTS
+```
+
 ### Route A: Kefka/Phantom
 
 1. Reach the first Save Point (TBD: how much experience to give to Terra)
