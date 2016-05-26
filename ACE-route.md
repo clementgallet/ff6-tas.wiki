@@ -76,6 +76,33 @@ Add something to end the fight cleanly like:
 60            RTS
 ```
 
+### RAM manipulation in bsnes
+
+Relevent code:
+
+```
+auto Random::seed(uint seed) -> void {
+  iter = seed;
+}
+
+auto Random::operator()(uint result) -> uint {
+  if(!settings.random) return result;
+  return iter = (iter >> 1) ^ (((iter & 1) - 1) & 0xedb88320);
+}
+```
+
+```
+auto System::power() -> void {
+  random.seed((uint)time(0));
+
+  cpu.power();
+```
+
+```
+auto CPU::power() -> void {
+  for(auto& byte : wram) byte = random(0x55);
+```
+
 ### Route A: Kefka/Phantom
 
 1. Reach the first Save Point (TBD: how much experience to give to Terra)
