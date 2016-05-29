@@ -155,17 +155,18 @@ Kefka fight: lv5 + earrings + magitek. Remove Buckler after Kefka!
 2. Exit Narshe and save (slot 2)
 3. Save/reset on slot 1 before $1E80 (keep all event bits)
 4. Load slot 1 and save/reset on slot 2 before $1EB8 (overwrite most event bits but keep Sprint Shoes effect and available characters)
-5. Enter Narshe and perform Kefka at Narshe (buy Sprint Shoes before? Kefka route (Earrings/Wall Ring?))
+5. Load slot 2, enter Narshe and perform Kefka at Narshe (buy Sprint Shoes before? Kefka route (Earrings/Wall Ring?))
 6. Take Sabin, Cyan et Locke in the team
 7. Reach coords 4D-4B, save on slot 1, 2 and save/reset on slot 3 before $1E80 (overwrite team)
 8. Load slot 3 and save/reset on slot 2 before $1F62 (coords 9C-CE)
 9. Load slot 2, reach coords 9C-C2, save on slot 3 and save/reset on slot 1 before $1F61
-10. Load slot 1, reach coords A7-B4, save on slot 2 and save/reset on slot 3 before $1F61
-11. Load slot 3 and enter Cave to the Sealed Gate until the save point (take Assassin? Magicite?). Save on slot 1 and save/reset on slot 2 before $1F60 if items taken 
-12. Load slot 2, enter Forest by North or South (+1 save/reset). Enter first save point and save/reset on slot 1
-13. Load save slot 1 and grab X-Ether or Gold Hairpin
+10. Load slot 1, enter Doma Castle, go to coords 18-34, open menu and exit. Save on slot 1
+11. Reach coords A7-B4, save on slot 2 and save/reset on slot 3 before $1F61
+12. Load slot 3 and enter Cave to the Sealed Gate until the save point (take Assassin? Magicite?). Save on slot 3, save/reset on slot 1 before $1FC0 and save/reset on slot 2 before $1F60 if items taken
+13. Load slot 2, enter Forest by North or South (+1 save/reset). Enter first save point and save/reset on slot 1 before $1F63
+14. Load slot 1 and grab X-Ether or Gold Hairpin
 
-Number of resets: 8/9
+Number of resets: 9/10
 
 ### Route B: WoR/Umaro
 
