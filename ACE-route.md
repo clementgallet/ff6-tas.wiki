@@ -145,6 +145,8 @@ auto CPU::power() -> void {
 23. Reach the first Save Point of Phantom Train, and save/reset on slot 1
 24. Load save slot 1 and grab X-Ether of Gold Hairpin
 
+Number of resets: 16/17
+
 Kefka fight: lv5 + earrings + magitek. Remove Buckler after Kefka!
 
 ### Route A2: Locke/Kefka/Phantom
@@ -163,7 +165,7 @@ Kefka fight: lv5 + earrings + magitek. Remove Buckler after Kefka!
 12. Load slot 2, enter Forest by North or South (+1 save/reset). Enter first save point and save/reset on slot 1
 13. Load save slot 1 and grab X-Ether or Gold Hairpin
 
-Number of resets: 8
+Number of resets: 8/9
 
 ### Route B: WoR/Umaro
 
