@@ -151,22 +151,21 @@ Kefka fight: lv5 + earrings + magitek. Remove Buckler after Kefka!
 
 ### Route A2: Locke/Kefka/Phantom
 
-1. Save on first or second save point in Narshe (slot 1 and 3)
-2. Exit Narshe and save (slot 2)
-3. Save/reset on slot 1 before $1E80 (keep all event bits)
-4. Load slot 1 and save/reset on slot 2 before $1EB8 (overwrite most event bits but keep Sprint Shoes effect and available characters)
-5. Load slot 2, enter Narshe and perform Kefka at Narshe (buy Sprint Shoes before? Kefka route (Earrings/Wall Ring?))
-6. Take Sabin, Cyan et Locke in the team
-7. Reach coords 4D-4B, save on slot 1, 2 and save/reset on slot 3 before $1E80 (overwrite team)
-8. Load slot 3 and save/reset on slot 2 before $1F62 (coords 9C-CE)
-9. Load slot 2, reach coords 9C-C2, save on slot 3 and save/reset on slot 1 before $1F61
-10. Load slot 1, enter Doma Castle, go to coords 18-34, open menu and exit. Save on slot 1
-11. Reach coords A7-B4, save on slot 2 and save/reset on slot 3 before $1F61
-12. Load slot 3 and enter Cave to the Sealed Gate until the save point (take Assassin? Magicite?). Save on slot 3, save/reset on slot 1 before $1FC0 and save/reset on slot 2 before $1F60 if items taken
-13. Load slot 2, enter Forest by North or South (+1 save/reset). Enter first save point and save/reset on slot 1 before $1F63
-14. Load slot 1 and grab X-Ether or Gold Hairpin
+1. Use RTC=10738 -> $1F60 = 9B-CD and $1E20 = 70-98
+2. Save on first save point in Narshe (slot 1)
+3. Exit Narshe, reach coords 4D-4B, save on slot 2 and 3 and save/reset on slot 1 before $1E80 (keep all event bits)
+4. Load slot 1 and perform Kefka at Narshe (Terra lv5? Unequip Locke weapon during Kefka fight)
+6. Take Sabin, Cyan et Locke in the team. Sell Locke's weapon, buy Sprint Shoes
+7. Exit Narshe, save on slot 2, 3 and save/reset on slot 1 before $1E80 (overwrite team)
+8. Load slot 1 and save/reset on slot 2 before $1F62 (coords 9B-CD)
+9. Load slot 2, reach coords 9B-C2, save on slot 1 and save/reset on slot 3 before $1F61
+10. Load slot 3, enter Doma Castle, go to coords 18-34, open menu and exit.
+11. Reach coords A7-B4, save on slot 2, 3 and save/reset on slot 1 before $1F61
+12. Load slot 1 and enter Cave to the Sealed Gate until the save point. Save on slot 1, 2, save/reset on slot 3 before $1FC0
+13. Load slot 2, enter Forest by North or South (+1 save/reset). Recruit Phantom, enter first save point and save/reset on slot 3 before $1F63
+14. Load slot 3 and grab X-Ether or Gold Hairpin
 
-Number of resets: 9/10
+Number of resets: 7/8
 
 ### Route B: WoR/Umaro
 
