@@ -68,6 +68,7 @@ X-Ether:
 Code to input (X = 0x97):
 C2 20          REP #$20       16-bit accumulator
 A9 62 13       LDA #$1362
+18             CLC            Dummy
 9D 4E 12       STA $124E,x    Set event pointer to the ending
 0C 4F 1F       TSB $1F4F      Set NPC event bit to get full ending
 69 7F 02       ADC #$027F     (A=$15E1)
@@ -91,8 +92,8 @@ One solution: seed=29857
 
 Menu config:
 
-- $1DBA = 70 A4
-- $1D60 = C2 20 A9 62 13 9D 4E 12 0C 4F 1F 69 7F 02 1B E2 20 (7B 3A 8D 3A 3A | 8E 3A 3A) 5C 16 01 C1
+- $1DBA = 70 A5
+- $1D61 = C2 20 A9 62 13 18 9D 4E 12 0C 4F 1F 69 7F 02 1B E2 20 (7B 3A 8D 3A 3A | 8E 3A 3A) 5C 16 01 C1
 
 ### RAM manipulation in bsnes
 
