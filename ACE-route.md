@@ -68,12 +68,13 @@ X-Ether:
 Code to input (X = 0x97):
 C2 20          REP #$20       16-bit accumulator
 A9 62 13       LDA #$1362
-9D 4E 12       STA $124E,x    ($12E5)
+9D 4E 12       STA $124E,x    Set event pointer to the ending
+0C 4F 1F       TSB $1F4F      Set NPC event bit to get full ending
 69 7F 02       ADC #$027F     (A=$15E1)
-1B             TCS
+1B             TCS            Fix the stack
+E2 20          SEP #$20       8-bit accumulator
 7B 3A 8D 3A 3A TDC DEC STA $3A3A       Kill all enemies
 or 8E 3A 3A    STX $3A3A  (if current X value is ok)
-E2 20          SEP #$20       16-bit accumulator
 5C 16 01 C1    JML $C10116    Or any address in the C1 bank that leads to a RTS
 ```
 
@@ -81,16 +82,17 @@ Setup:
 
 Constraints for unintialized RAM:
 
-- $1F60 = 1C
-- $1F61 = 2E
+- $1F60 = 9B
+- $1F61 = CD
 - $1E20 = 70
 - $1E21 = 98
 
-One solution: seed=136560
+One solution: seed=29857
 
-Menu config: 
+Menu config:
+
 - $1DBA = 70 A4
-- $1D60 = C2 20 A9 62 13 9D 4E 12 69 7F 02 1B 7B 3A 8D 3A 3A E2 20 5C 16 01 C1
+- $1D60 = C2 20 A9 62 13 9D 4E 12 0C 4F 1F 69 7F 02 1B E2 20 (7B 3A 8D 3A 3A | 8E 3A 3A) 5C 16 01 C1
 
 ### RAM manipulation in bsnes
 
