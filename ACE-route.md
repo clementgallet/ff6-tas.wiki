@@ -170,6 +170,25 @@ Kefka fight: lv5 + earrings + magitek. Remove Buckler after Kefka!
 
 Number of resets: 7/8
 
+### Route A3: Locke/Camp/Phantom
+
+0. Use RTC=29857 -> $1F60 = 9B-CD and $1E20 = 70-98
+1. Save on beginner's class save point in Narshe (slot 1)
+2. Go to Y=35, open menu and exit
+2. Exit Narshe, save on slot 2 and 3 (coords 54-22)
+4. Enter Narshe again, go to X=18, enter and close menu
+5. Exit Narshe and save/reset on slot 3 before $1FC1 (no checksum manip required)
+8. Load slot 1 and save/reset on slot 2 before $1F61 (coords 9B-CD)
+9. Load slot 2, reach coords A2-C2, save on slot 1 and save/reset on slot 3 before $1F61
+10. Load slot 3, enter Gau's father house and buy Sprint Shoes (sell Locke's weapon?)
+11. Reach coords A8-22, save on slot 2 and save/reset on slot 1 before $1F60
+12. Load slot 1 and enter Cave to the Sealed Gate until the save point. Save on slot 1, save/reset on slot 3 before $1FBF and save/reset on slot 2 before $1DC0 (transfer Locke's weapon)
+13. Load slot 2, perform Imperial Camp
+14. Enter Forest by North or South (+1 save/reset). Enter first save point and save/reset on slot 3 before $1F63
+14. Load slot 3 and grab X-Ether or Gold Hairpin
+
+Number of resets: 6/7
+
 ### Route B: WoR/Umaro
 
 1. Reach the first save point and escape Narshe.
